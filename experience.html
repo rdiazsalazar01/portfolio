@@ -41,11 +41,11 @@
 
   <div class="page-hero">
     <p class="page-hero-label reveal">Professional Experience</p>
-    <h1 class="page-hero-title reveal reveal-delay-1">Five Roles.<br><em style="font-style:italic; color:var(--terracotta);">One Throughline.</em></h1>
+    <h1 class="page-hero-title reveal reveal-delay-1">Six Roles.<br><em style="font-style:italic; color:var(--terracotta);">One Throughline.</em></h1>
     <p class="page-hero-desc reveal reveal-delay-2">
-      Financial analytics, digital transformation, manufacturing process engineering, product design, 
-      and additive manufacturing research - each role added a new layer, from business judgment and 
-      data analysis to manufacturing troubleshooting, mechanical design, and independent scientific research.
+      Aerospace systems, mechanical design, manufacturing process engineering, data analysis, and 
+      additive manufacturing research - each role strengthened how I analyze, build, troubleshoot, 
+      and communicate engineering work.
     </p>
   </div>
 
@@ -58,41 +58,41 @@
       <p style="color: var(--terracotta); font-weight: 600; margin-top: -0.5rem; margin-bottom: 1rem;">FAST-AM Lab, Northwestern University · Advisor: Professor Tao Sun</p>
       <div class="section-body">
         <p>
-          I currently conduct undergraduate research on wire-laser Directed Energy Deposition 
+          I conducted undergraduate research on wire-laser Directed Energy Deposition 
           (DED), supported by a <strong>$4,500 McCormick Summer Undergraduate Research Award</strong> 
           (the Robert and Barbara Feldmann Undergraduate Research Award) - funding I secured by 
           developing an independent research proposal and experimental plan rather than simply joining 
           an existing lab workflow. The work spans two research streams and sits at the intersection 
           of mechanical design, fluid dynamics, materials science, vibrations, and scientific software 
-          development.
+          development. I completed the fixture design, multiphysics modeling, high-speed imaging 
+          analysis, and supporting software described below.
         </p>
       </div>
 
       <p class="section-label" style="margin-top: 2rem;">Research Stream 1 - Vibration-Assisted Wire-Laser DED</p>
       <div class="section-body">
         <p>
-          This stream investigates whether controlled low-frequency mechanical vibration applied to 
+          This stream investigated whether controlled low-frequency mechanical vibration applied to 
           the substrate during wire-laser DED of Inconel 718 can change melt-pool fluid motion, 
           solidification behavior, and grain morphology - specifically, whether vibrating near a 
           relevant natural frequency can promote a more homogeneous, equiaxed grain structure instead 
           of the directional, columnar structure conventional DED tends to produce. The experimental 
-          matrix spans a baseline case plus 50, 200, 350, and 500 Hz.
+          matrix spanned a baseline case plus 50, 200, 350, and 500 Hz.
         </p>
         <p>
-          A large share of this work has been mechanical: designing a vibration fixture that can 
+          A large share of this work was mechanical: designing a vibration fixture that could 
           transmit lateral motion to a small metal substrate inside a laser deposition machine without 
           disturbing the rest of the system. Early concepts that clamped directly to the machine's 
           existing rigid jaw failed for a simple reason - a rigidly constrained plate absorbs the 
-          exact displacement the exciter is trying to create. The concept that solved this uses a 
+          exact displacement the exciter is trying to create. The concept that solved this used a 
           fixed aluminum base plate, a lighter moving plate connected through thin spring-steel 
-          flexures, and an accelerometer positioned to measure the substrate's actual motion rather 
-          than assuming the commanded signal reached it unchanged.
+          flexures, allowing controlled lateral motion while isolating the rest of the machine.
         </p>
         <p>
-          In parallel, I'm building a multiphysics melt-pool model in <strong>ANSYS Fluent</strong> 
+          In parallel, I built a multiphysics melt-pool model in <strong>ANSYS Fluent</strong> 
           using Volume of Fluid multiphase modeling and custom C user-defined functions to implement 
           a moving Gaussian laser heat source, wire mass/momentum addition, surface-tension-driven 
-          (Marangoni) flow, and vibration forcing. A major share of this work has been diagnosing 
+          (Marangoni) flow, and vibration forcing. A major share of this work involved diagnosing 
           numerical instability - Courant-number spikes, reverse flow at pressure outlets, and 
           restart inconsistencies - and learning to distinguish a genuine physical result from a 
           numerical artifact, ultimately converging on a stable adaptive time-step range between 
@@ -103,10 +103,10 @@
       <p class="section-label" style="margin-top: 2rem;">Research Stream 2 - Cavity &amp; Bubble Formation Analysis</p>
       <div class="section-body">
         <p>
-          I'm also looking into cavity and bubble formation in wire-laser DED, analyzing high-speed 
+          I also investigated cavity and bubble formation in wire-laser DED by analyzing high-speed 
           imaging to understand how cavities initiate, grow, and collapse, and how that behavior 
           relates to bubble generation and potential trapped porosity - a mechanism that remains 
-          poorly characterized in this process. My contribution includes frame-by-frame image analysis 
+          poorly characterized in this process. My contribution included frame-by-frame image analysis 
           and developing a <strong>custom analysis tool</strong> to make that process faster and more 
           consistent: bubble tracking with nearest-neighbor linking, polygon-based cavity boundary 
           tracing, image contrast/ROI enhancement, and a unified data export format so a full analysis 
@@ -125,14 +125,44 @@
 
     <!-- ROLE 2 -->
     <div class="project-section reveal">
+      <p class="section-label">September 2024 - Present · Evanston, IL</p>
+      <h2 class="section-title" style="font-size: 1.5rem;">Launch Vehicle Engineer</h2>
+      <p style="color: var(--terracotta); font-weight: 600; margin-top: -0.5rem; margin-bottom: 1rem;">Northwestern University Space Technology and Rocketry Society (NUStars)</p>
+      <div class="section-body">
+        <p>
+          As a member of Northwestern's rocketry team, I helped design, manufacture, integrate, and 
+          launch competition vehicles for NASA Student Launch and the Intercollegiate Rocket 
+          Engineering Competition (IREC). Our 2025 NASA Student Launch team placed 
+          <strong>10th among more than 70 university teams</strong>.
+        </p>
+        <p>
+          My primary contributions included designing and manufacturing an in-house fiberglass 
+          composite airframe and Von Karman nose cone through six vacuum-bagged layup iterations, 
+          then validating the design with ANSYS Mechanical and Fluent. I also designed an aerodynamic 
+          onboard camera housing that captured the team's first in-flight visual confirmation of its 
+          active drag system actuating. Beyond those projects, I contributed to the hands-on work of 
+          building, integrating, testing, and preparing the team's rockets for competition launches.
+        </p>
+      </div>
+      <div class="img-grid-3 reveal" style="margin-top: 1.5rem;">
+        <span class="tag">Launch Vehicle Integration</span>
+        <span class="tag">Composite Manufacturing</span>
+        <span class="tag">ANSYS Mechanical &amp; Fluent</span>
+        <span class="tag">Aerodynamic Design</span>
+        <span class="tag">Flight Testing</span>
+      </div>
+    </div>
+
+    <div class="project-section reveal">
       <p class="section-label">January 2026 - May 2026 · Chicago, IL</p>
       <h2 class="section-title" style="font-size: 1.5rem;">Engineering Design Intern</h2>
       <p style="color: var(--terracotta); font-weight: 600; margin-top: -0.5rem; margin-bottom: 1rem;">Tackform</p>
       <div class="section-body">
         <p>
           At Tackform, I moved into product-focused mechanical design - working on vehicle-mounted 
-          accessories and mounting hardware, including device mounts, fairleads, and mounting plates, 
-          designed and revised in SolidWorks. Around 15 manufacturable components moved through my 
+          accessories and mounting hardware, including device mounts, fairleads, and seat-mounted 
+          support structures for modular in-vehicle workstations such as large laptop mounts. I 
+          designed and revised these systems in SolidWorks. Around 15 manufacturable components moved through my 
           hands over the internship, each intended for real automotive use, not just a rendering.
         </p>
         <p>
@@ -158,18 +188,21 @@
       <p style="color: var(--terracotta); font-weight: 600; margin-top: -0.5rem; margin-bottom: 1rem;">CertainTeed, Saint-Gobain</p>
       <div class="section-body">
         <p>
-          My first plant-floor engineering role, supporting the K12 cold-end line at a fiberglass 
+          My first plant-floor engineering role put me in charge of engineering support for the K12 
+          cold end at a fiberglass 
           insulation facility generating more than $300,000 per day in product value - an environment 
           where a small equipment failure could create significant downtime fast. I worked directly 
           with nodulators, automated baggers, compression rams, conveyors, robotic stacking systems, 
           and date-coding equipment, performing root-cause analysis on recurring mechanical and 
-          pneumatic failures.
+          pneumatic failures. By learning how the entire cold-end process behaved, I identified 
+          opportunities to improve reliability, throughput, maintainability, and day-to-day operation 
+          across several projects.
         </p>
         <p>
-          One of the most important lessons of the internship had nothing to do with equipment 
-          drawings: operators and maintenance technicians who worked the line every day had years of 
-          pattern recognition that no manual could replace. I learned to treat their input as real 
-          engineering evidence, not just anecdotal color layered on top of "real" analysis.
+          The operators and maintenance technicians who ran the line every day often understood its 
+          behavior better than the drawings could show. I learned to treat their pattern recognition 
+          as engineering evidence and combine it with direct observation, equipment data, and 
+          mechanical analysis when diagnosing problems and developing improvements.
         </p>
       </div>
 
@@ -220,17 +253,18 @@
         <p>
           I returned to City National Bank for a second summer in a more technical role, supporting 
           workforce planning, cost modeling, client-data analysis, and business intelligence reporting. 
-          I built and maintained Excel-based workforce and cost models used to evaluate staffing 
-          scenarios, and used SQL to extract, merge, clean, and validate client data - then used SQL 
-          and Qlik to support client segmentation and reporting across the bank's data systems.
+          I used SQL not only to extract, merge, clean, and validate client records, but also to analyze 
+          customer behavior and build repeatable models for managers across the bank. I regularly 
+          translated ad hoc questions from senior leaders into structured datasets, Excel models, and 
+          Qlik analyses they could use for planning and decision-making.
         </p>
         <p>
-          The biggest lesson of the summer: a query running successfully and a query being 
-          <em>correct</em> are two different things. I cleaned, segmented, and validated hundreds of 
-          client records, checking for missing information, inconsistent classifications, duplicates, 
-          and logic that produced results that didn't actually make business sense. That validation 
-          mindset - never assuming an output is right just because the tool ran without errors - 
-          carried directly into how I approach simulation and experimental data today.
+          My largest independent analysis evaluated whether the bank should expand into the 
+          small-business lending market, complementing its existing focus on larger loans. I combined 
+          internal client and portfolio data with external market research, segmented the opportunity, 
+          and built revenue, cost, and profitability models to test the business case under different 
+          assumptions. I then presented the proposed market strategy and financial outlook to 
+          leadership, turning an open-ended growth question into a traceable, quantitative recommendation.
         </p>
       </div>
       <div class="img-grid-3 reveal" style="margin-top: 1.5rem;">
