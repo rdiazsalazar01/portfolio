@@ -1,4 +1,4 @@
-# IMAGE GUIDE — Rodrigo Diaz Portfolio
+# IMAGE GUIDE - Rodrigo Diaz Portfolio
 # ============================================================
 # Rename your uploaded files to match these names exactly,
 # then place them all inside the `images/` folder.
@@ -8,7 +8,7 @@
 # 1. Create a folder called `images/` at the root of your portfolio (same level as index.html)
 # 2. Rename each uploaded file using the table below
 # 3. Place all renamed files into the `images/` folder
-# 4. Launch the site — all images will load automatically
+# 4. Launch the site - all images will load automatically
 
 ---
 
@@ -28,34 +28,34 @@
 
 ---
 
-## MARS ROVER — projects/mars-rover.html
+## MARS ROVER - projects/mars-rover.html
 
 | Rename To                | Content                                            |
 |--------------------------|----------------------------------------------------|
 | mars_edl.png             | NASA EDL sequence diagram (also used as thumb_mars)|
 | mars_fbd.png             | Free body diagrams for 3 descent phases            |
-| mars_conv_normal.png     | Fuel convergence plot — normal atmosphere          |
-| mars_conv_modified.png   | Fuel convergence plot — modified atmosphere        |
+| mars_conv_normal.png     | Fuel convergence plot - normal atmosphere          |
+| mars_conv_modified.png   | Fuel convergence plot - modified atmosphere        |
 | mars_fuel_scatter.png    | Scatter: fuel used vs. rocket ignition altitude    |
 | mars_safe_unsafe.png     | Safe/unsafe classification vs. target velocity     |
 
 ---
 
-## AIRCRAFT WING — projects/aircraft-wing.html
+## AIRCRAFT WING - projects/aircraft-wing.html
 
 | Rename To              | Content                                              |
 |------------------------|------------------------------------------------------|
 | wing_spar_cross.png    | I-beam spar cross section with labeled dimensions    |
 | wing_profile.png       | Airfoil planform, 1.5 m span                         |
-| wing_top_view.png      | Wing top view — spar and rib placement dimensions    |
+| wing_top_view.png      | Wing top view - spar and rib placement dimensions    |
 | wing_ansys_bc.png      | ANSYS setup: fixed support + 1,544.9 Pa pressure     |
-| wing_deform_noskin.png | ANSYS total deformation — skin hidden (internal)     |
-| wing_deform_skin.png   | ANSYS total deformation — full wing with skin        |
+| wing_deform_noskin.png | ANSYS total deformation - skin hidden (internal)     |
+| wing_deform_skin.png   | ANSYS total deformation - full wing with skin        |
 | wing_shear_stress.png  | Shear stress XY at spar-rib junction                 |
 
 ---
 
-## HEAT SINK — projects/heat-sink.html
+## HEAT SINK - projects/heat-sink.html
 
 | Rename To                | Content                                          |
 |--------------------------|--------------------------------------------------|
@@ -73,7 +73,7 @@
 
 ---
 
-## NUSTARS AIRFRAME — projects/nustars-airframe.html
+## NUSTARS AIRFRAME - projects/nustars-airframe.html
 
 | Rename To               | Content                                           |
 |-------------------------|---------------------------------------------------|
@@ -83,17 +83,17 @@
 | airframe_fea_deform.png | ANSYS total deformation (max 1.16 × 10⁻⁵ m)      |
 | airframe_cfd_velocity.png | CFD velocity contour at transonic speed         |
 | airframe_cfd_temp.png   | CFD temperature contour (stagnation heating)      |
-| airframe_final.png      | Final nose cone with aluminum tip — physical photo|
+| airframe_final.png      | Final nose cone with aluminum tip - physical photo|
 | airframe_cad.png        | Von Karman nose cone CAD model                    |
 
 ---
 
-## ONBOARD CAMERA — projects/onboard-camera.html
+## ONBOARD CAMERA - projects/onboard-camera.html
 
 | Rename To                  | Content                                          |
 |----------------------------|--------------------------------------------------|
-| camera_pdr_interior.png    | PDR CAD — interior layout, camera in nose cone   |
-| camera_pdr_housing.png     | PDR housing iterations — green CAD profiles      |
+| camera_pdr_interior.png    | PDR CAD - interior layout, camera in nose cone   |
+| camera_pdr_housing.png     | PDR housing iterations - green CAD profiles      |
 | camera_switchband.png      | Switchband engineering drawing with dimensions   |
 | camera_openrocket.png      | OpenRocket stability analysis comparison         |
 | camera_prototypes.png      | Blue 3D-printed prototype housings (two halves)  |
@@ -106,21 +106,21 @@
 
 ---
 
-## BRAKE CALIPER — projects/brake-caliper.html
+## BRAKE CALIPER - projects/brake-caliper.html
 
 | Rename To               | Content                                            |
 |-------------------------|----------------------------------------------------|
-| caliper_design_space.png| Design space FEA — Von Mises at 21.96 MPa         |
-| caliper_topology.png    | Topology optimization results — left and right     |
-| caliper_deflection.png  | Arm deflection comparison — left and right (mm)    |
-| caliper_iter1_cad.png   | Iteration 1 CAD — L-bracket geometry               |
-| caliper_iter2_cad.png   | Iteration 2 CAD — redesigned left and right        |
-| caliper_stress.png      | Iteration 2 Von Mises stress — left and right      |
+| caliper_design_space.png| Design space FEA - Von Mises at 21.96 MPa         |
+| caliper_topology.png    | Topology optimization results - left and right     |
+| caliper_deflection.png  | Arm deflection comparison - left and right (mm)    |
+| caliper_iter1_cad.png   | Iteration 1 CAD - L-bracket geometry               |
+| caliper_iter2_cad.png   | Iteration 2 CAD - redesigned left and right        |
+| caliper_stress.png      | Iteration 2 Von Mises stress - left and right      |
 | caliper_printed.png     | Physical Nylon 12 printed calipers on wood bench   |
 
 ---
 
-## MARLEY ROLLER — projects/marley-roller.html
+## MARLEY ROLLER - projects/marley-roller.html
 
 | Rename To           | Content                                       |
 |---------------------|-----------------------------------------------|
@@ -130,11 +130,11 @@
 
 ---
 
-## JACK-IN-A-BOX — projects/jack-in-a-box.html
+## JACK-IN-A-BOX - projects/jack-in-a-box.html
 
 | Rename To            | Content                                           |
 |----------------------|---------------------------------------------------|
-| jib_diagram.png      | Hand-drawn reference frame diagram (w, b1–b4, j1–j4) |
+| jib_diagram.png      | Hand-drawn reference frame diagram (w, b1-b4, j1-j4) |
 | jib_simulation.png   | Plotly animation screenshot (blue box, green jack)|
 
 ---
@@ -177,3 +177,31 @@ portfolio/
 2. Upload the entire `portfolio/` folder contents to the repository root
 3. Go to Settings → Pages → Source: Deploy from branch → main → / (root)
 4. Your site will be live at `https://yourusername.github.io` in a few minutes
+
+
+## QUADCOPTER - projects/quadcopter-frame.html
+
+Place these 13 images in the existing images/ folder. The page references them
+directly and shows them after they are added and the page is refreshed.
+Missing images are hidden; the project cards retain their results panel until
+the thumbnail is available. No flight photo is needed.
+
+| Filename | Content |
+|---|---|
+| thumb_drone.jpg | Separate thumbnail showing the completed optimized drone |
+| drone_frames_comparison.jpg | Photo of both physical frames |
+| drone_baseline.png | Baseline frame SolidWorks screenshot |
+| drone_optimized.png | Redesigned frame SolidWorks screenshot |
+| drone_frame_pressure.png | Flow Analysis Results by Boundaries numerical frame-pressure readout |
+| drone_cfd_setup.png | nTop CFD setup showing propeller circles above the frame |
+| drone_cfd_pressure.png | Overall CFD pressure distribution |
+| drone_ansys_loads.png | ANSYS loads and boundary conditions |
+| drone_baseline_stress.png | Baseline von Mises stress |
+| drone_optimized_stress.png | Redesigned von Mises stress |
+| drone_baseline_deformation.png | Baseline total deformation |
+| drone_optimized_deformation.png | Redesigned total deformation |
+| drone_electronics.png | Photo labeled with motors, FC, ESC, receiver, capacitor, and battery connector |
+
+Export CAD and simulation screenshots as PNG. Keep legends, units, and deformation
+scale factors visible. The numerical pressure readout is useful: include its title,
+value, and units. JPEG photos must be actual JPEG files, not renamed PNG files.

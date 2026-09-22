@@ -1,5 +1,5 @@
 /* ================================================
-   shared.js — Portfolio of Rodrigo Diaz
+   shared.js - Portfolio of Rodrigo Diaz
    ================================================ */
 
 // ── SCROLL REVEAL ──────────────────────────────
@@ -24,34 +24,88 @@ if (nav) {
   }, { passive: true });
 }
 
-// ── DROPDOWN — CLICK TO OPEN, CLICK OUTSIDE TO CLOSE ──
-const dropdowns = document.querySelectorAll('.nav-dropdown');
-
-dropdowns.forEach(dropdown => {
-  const trigger = dropdown.querySelector('a');
+// Hover flyouts with click/tap and keyboard alternatives.
+document.querySelectorAll('.nav-dropdown').forEach(dropdown => {
+  const trigger = dropdown.querySelector('.nav-projects-toggle');
   const menu = dropdown.querySelector('.nav-dropdown-menu');
-
-  // Click the trigger link to toggle
-  trigger.addEventListener('click', (e) => {
-    e.preventDefault();
-    const isOpen = dropdown.classList.contains('open');
-    // Close all other dropdowns
-    dropdowns.forEach(d => d.classList.remove('open'));
-    // Toggle this one
-    if (!isOpen) dropdown.classList.add('open');
+  const groups = [...dropdown.querySelectorAll('.nav-group-toggle')];
+  let closeTimer;
+  function position() {
+    if (window.innerWidth <= 600) { menu.style.removeProperty('--menu-left'); return; }
+    const rect = dropdown.getBoundingClientRect();
+    const width = Math.min(330, (window.innerWidth - 32) / 2);
+    const left = Math.max(16, Math.min(rect.left, window.innerWidth - width * 2 - 16));
+    menu.style.setProperty('--menu-left', (left - rect.left) + 'px');
+  }
+  function setGroup(button, open) {
+    button.setAttribute('aria-expanded', String(open));
+    document.getElementById(button.getAttribute('aria-controls')).hidden = !open;
+  }
+  function open() {
+    clearTimeout(closeTimer);
+    position();
+    menu.hidden = false;
+    dropdown.classList.add('open');
+    trigger.setAttribute('aria-expanded', 'true');
+  }
+  function close() {
+    clearTimeout(closeTimer);
+    dropdown.classList.remove('open');
+    trigger.setAttribute('aria-expanded', 'false');
+    menu.hidden = true;
+    groups.forEach(button => setGroup(button, false));
+  }
+  function select(button) {
+    open();
+    groups.forEach(other => setGroup(other, other === button));
+  }
+  dropdown.addEventListener('pointerenter', event => { if (event.pointerType === 'mouse') open(); });
+  dropdown.addEventListener('pointerleave', event => {
+    if (event.pointerType === 'mouse') closeTimer = setTimeout(close, 180);
   });
+  trigger.addEventListener('click', event => {
+    if (event.pointerType === 'mouse') return open();
+    trigger.getAttribute('aria-expanded') === 'true' ? close() : open();
+  });
+  groups.forEach(button => {
+    button.parentElement.addEventListener('pointerenter', event => { if (event.pointerType === 'mouse') select(button); });
+    button.addEventListener('click', () => {
+      const expanded = button.getAttribute('aria-expanded') === 'true';
+      if (window.innerWidth > 600) select(button);
+      else { open(); groups.forEach(other => setGroup(other, other === button && !expanded)); }
+    });
+    button.addEventListener('keydown', event => {
+      if (event.key === 'ArrowRight') {
+        select(button);
+        document.getElementById(button.getAttribute('aria-controls')).querySelector('a').focus();
+        event.preventDefault();
+      }
+    });
+    button.nextElementSibling.addEventListener('keydown', event => {
+      if (event.key === 'ArrowLeft') { setGroup(button, false); button.focus(); event.preventDefault(); }
+    });
+  });
+  document.addEventListener('click', event => { if (!dropdown.contains(event.target)) close(); });
+  dropdown.addEventListener('focusout', event => { if (!dropdown.contains(event.relatedTarget)) close(); });
+  dropdown.addEventListener('keydown', event => {
+    if (event.key === 'Escape') { close(); trigger.focus(); event.preventDefault(); }
+  });
+  window.addEventListener('resize', position);
 });
 
-// Click anywhere outside to close
-document.addEventListener('click', (e) => {
-  if (!e.target.closest('.nav-dropdown')) {
-    dropdowns.forEach(d => d.classList.remove('open'));
-  }
-});
 
-// Escape key to close
-document.addEventListener('keydown', (e) => {
-  if (e.key === 'Escape') {
-    dropdowns.forEach(d => d.classList.remove('open'));
+// Show supplied drone images; retain a clean layout while files are pending.
+document.querySelectorAll('[data-drone-image]').forEach(img => {
+  const figure = img.closest('[data-drone-figure]');
+  const fallback = figure.nextElementSibling?.matches('[data-drone-fallback]') ? figure.nextElementSibling : null;
+  function update() {
+    const loaded = img.complete && img.naturalWidth > 0;
+    figure.hidden = !loaded;
+    if (fallback) fallback.hidden = loaded;
   }
+  img.addEventListener('load', update);
+  img.addEventListener('error', update);
+  // Hidden lazy images may not begin loading, so request them immediately.
+  img.loading = 'eager';
+  update();
 });

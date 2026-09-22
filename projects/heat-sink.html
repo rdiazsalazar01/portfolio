@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Binder-Jet Heat Sink Design — Rodrigo Diaz</title>
-  <link rel="stylesheet" href="../style.css" />
+  <title>Binder-Jet Heat Sink Design - Rodrigo Diaz</title>
+  <link rel="stylesheet" href="../style.css?v=project-results-4" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 </head>
@@ -15,22 +15,37 @@
     <ul class="nav-links">
       <li><a href="../index.html" class="nav-home">Home</a></li>
       <li class="nav-dropdown">
-        <a href="../projects.html">Projects <span class="nav-dropdown-caret">▾</span></a>
-        <div class="nav-dropdown-menu">
-          <a href="../projects.html"><span class="nav-dropdown-num">All</span> All Projects</a>
-          <a href="f1-rear-wing-cfd.html"><span class="nav-dropdown-num">01</span> F1 Rear Wing CFD Analysis</a>
-          <a href="mars-rover.html"><span class="nav-dropdown-num">02</span> Mars Rover EDL Optimization</a>
-          <a href="dragonfly-rotorcraft.html"><span class="nav-dropdown-num">03</span> Dragonfly Rotorcraft Power Analysis</a>
-          <a href="nustars-airframe.html"><span class="nav-dropdown-num">04</span> Fiberglass Composite Airframe</a>
-          <a href="onboard-camera.html"><span class="nav-dropdown-num">05</span> Onboard Video System</a>
-          <a href="high-power-rocket.html"><span class="nav-dropdown-num">06</span> High-Power Rocket Build</a>
-          <a href="aircraft-wing.html"><span class="nav-dropdown-num">07</span> Aircraft Wing Structural Analysis</a>
-          <a href="gearbox-design.html"><span class="nav-dropdown-num">08</span> Two-Stage Gearbox Design</a>
-          <a href="bicycle-rim-vibration.html"><span class="nav-dropdown-num">09</span> Bicycle Rim Radial Vibration</a>
-          <a href="jack-in-a-box.html"><span class="nav-dropdown-num">10</span> Jack-in-a-Box Simulation</a>
-          <a href="heat-sink.html"><span class="nav-dropdown-num">11</span> Binder-Jet Heat Sink Design</a>
-          <a href="brake-caliper.html"><span class="nav-dropdown-num">12</span> Bicycle Brake Caliper</a>
-          <a href="marley-roller.html"><span class="nav-dropdown-num">13</span> Marley Floor Roller</a>
+        <button type="button" class="nav-projects-toggle" aria-expanded="false" aria-controls="project-menu">Projects <span class="nav-dropdown-caret" aria-hidden="true">▾</span></button>
+        <div class="nav-dropdown-menu" id="project-menu" hidden>
+          <div class="nav-project-group">
+            <button type="button" class="nav-group-toggle" aria-expanded="false" aria-controls="project-group-0">Flight Vehicles &amp; Systems<span aria-hidden="true">›</span></button>
+            <div class="nav-group-links" id="project-group-0" hidden>
+              <a href="quadcopter-frame.html">Quadcopter Design and Optimization</a>
+              <a href="nustars-airframe.html">Fiberglass Composite Airframe</a>
+              <a href="onboard-camera.html">Onboard Video System</a>
+              <a href="high-power-rocket.html">L1 Rocket</a>
+            </div>
+          </div>
+          <div class="nav-project-group">
+            <button type="button" class="nav-group-toggle" aria-expanded="false" aria-controls="project-group-1">Analysis &amp; Simulation<span aria-hidden="true">›</span></button>
+            <div class="nav-group-links" id="project-group-1" hidden>
+              <a href="f1-rear-wing-cfd.html">F1 Active Rear Wing Analysis</a>
+              <a href="aircraft-wing.html">Aircraft Wing Structural Analysis</a>
+              <a href="mars-rover.html">Mars Rover EDL Optimization</a>
+              <a href="dragonfly-rotorcraft.html">Dragonfly Rotorcraft Hover Power Analysis</a>
+            </div>
+          </div>
+          <div class="nav-project-group">
+            <button type="button" class="nav-group-toggle" aria-expanded="false" aria-controls="project-group-2">Mechanical Design &amp; Manufacturing<span aria-hidden="true">›</span></button>
+            <div class="nav-group-links" id="project-group-2" hidden>
+              <a href="brake-caliper.html">Bicycle Brake Caliper</a>
+              <a href="gearbox-design.html">Two-Stage Spur Gear Reduction Gearbox</a>
+              <a href="heat-sink.html">Binder-Jet Heat Sink Design</a>
+              <a href="bicycle-rim-vibration.html">Bicycle Rim Radial Vibration Analysis</a>
+              <a href="marley-roller.html">Marley Floor Roller</a>
+              <a href="jack-in-a-box.html">Jack-in-a-Box Simulation</a>
+            </div>
+          </div>
         </div>
       </li>
       <li><a href="../experience.html">Experience</a></li>
@@ -48,11 +63,11 @@
   <div class="project-hero">
     <div class="project-hero-inner">
       <div>
-        <p class="project-eyebrow reveal">11 · Thermal Systems</p>
+        <p class="project-eyebrow reveal">Thermal Systems</p>
         <h1 class="project-title reveal reveal-delay-1">Binder-Jet<br>Heat Sink Design</h1>
         <p class="project-description reveal reveal-delay-2">
           A modular wavy-fin heat sink designed specifically for binder-jet printing in 316L
-          stainless steel — validated with ANSYS steady-state thermal and Fluent CFD against
+          stainless steel - validated with ANSYS steady-state thermal and Fluent CFD against
           a straight-fin baseline, achieving a 7°C average temperature reduction in a more
           compact geometry.
         </p>
@@ -66,23 +81,11 @@
         </div>
       </div>
       <div class="project-meta reveal reveal-delay-2">
-        <div class="meta-item">
-          <p class="meta-label">Material</p>
-          <p class="meta-value">316L Stainless Steel</p>
-        </div>
-        <div class="meta-item">
-          <p class="meta-label">Process</p>
-          <p class="meta-value">Binder Jet Printing</p>
-        </div>
-        <div class="meta-item">
-          <p class="meta-label">Heat Flux</p>
-          <p class="meta-value">22,222 W/m² (20 W avionics chip)</p>
-        </div>
-        <div class="meta-item">
-          <p class="meta-label">Temp. Reduction</p>
-          <p class="meta-value">~7°C average vs. straight-fin baseline</p>
-        </div>
-      </div>
+<h2 class="results-box-title">Final Results</h2>
+<div class="meta-item"><p class="meta-label">End Result</p><p class="meta-value">The wavy-fin design achieved approximately 7 degrees C lower temperature than the straight-fin baseline in the analysis.</p></div><div class="meta-item"><p class="meta-label">Temperature Reduction</p><p class="meta-value">Approximately 7°C versus straight-fin baseline</p></div>
+<div class="meta-item"><p class="meta-label">Manufacturing Trials</p><p class="meta-value">Six specimens across two iterations</p></div>
+<div class="meta-item"><p class="meta-label">Heat-Load Case</p><p class="meta-value">20 W avionics chip</p></div>
+<div class="meta-item"><p class="meta-label">Design Outcome</p><p class="meta-value">Wavy-fin geometry refined after print trials</p></div></div>
     </div>
   </div>
 
@@ -90,18 +93,18 @@
 
     <div class="project-section reveal">
       <p class="section-label">Objective</p>
-      <h2 class="section-title">Design a heat sink that exploits what binder jetting makes possible — then prove it works.</h2>
+      <h2 class="section-title">Design a heat sink that exploits what binder jetting makes possible - then prove it works.</h2>
       <div class="section-body">
         <p>
-          Traditional heat sinks are limited by extrusion, casting, and machining — all of
+          Traditional heat sinks are limited by extrusion, casting, and machining - all of
           which restrict geometry to simple straight fins. These fins develop a thermal boundary
           layer along their length that progressively reduces heat transfer downstream.
           Binder jetting removes this manufacturing constraint, enabling complex, flow-disrupting
           geometries that are otherwise impossible to produce.
         </p>
         <p>
-          The project asked a direct question: can a wavy-fin design — one that only exists
-          because of additive manufacturing — outperform a taller conventional straight-fin
+          The project asked a direct question: can a wavy-fin design - one that only exists
+          because of additive manufacturing - outperform a taller conventional straight-fin
           baseline on thermal performance while occupying less space? The answer was validated
           through physical printing in 316L stainless steel, ANSYS steady-state thermal analysis,
           and ANSYS Fluent CFD under representative avionics chip loading conditions.
@@ -111,7 +114,7 @@
 
     <div class="project-section reveal">
       <p class="section-label">Design Development</p>
-      <h2 class="section-title">Two iterations, three specimens each — driven by print failures and simulation results.</h2>
+      <h2 class="section-title">Two iterations, three specimens each - driven by print failures and simulation results.</h2>
       <div class="section-body">
         <p>
           The conceptual design introduced wavy fins with circular and hexagonal perforations
@@ -119,7 +122,7 @@
           two failure modes: warping along the front and side planes caused by uneven shrinkage
           during sintering, and fin fanning caused by the base plate consolidating more than
           the individual fins. Both were directly attributable to the small-scale binder jetting
-          setup available — the parts had to be printed sideways due to height constraints,
+          setup available - the parts had to be printed sideways due to height constraints,
           introducing anisotropic shrinkage.
         </p>
         <p>
@@ -140,17 +143,17 @@
           <img src="../images/heatsink_cad_final.png" alt="Final design SolidWorks drawing" />
         </div>
       </div>
-      <p class="img-caption">Conceptual design with perforations and chamfered base (left) — final design with support beams, shortened fins, and hexagonal perforations (right)</p>
+      <p class="img-caption">Conceptual design with perforations and chamfered base (left) - final design with support beams, shortened fins, and hexagonal perforations (right)</p>
     </div>
 
     <div class="project-section reveal">
       <p class="section-label">Manufacturing Results</p>
-      <h2 class="section-title">Six parts across two iterations — each failure isolated one variable.</h2>
+      <h2 class="section-title">Six parts across two iterations - each failure isolated one variable.</h2>
       <div class="section-body">
         <p>
           The conceptual prints revealed warping and fanning. The final design prints resolved
-          the primary design-related defects. Remaining issues — feature collapse and minor
-          delamination — were traced to the available depowdering environment and manual
+          the primary design-related defects. Remaining issues - feature collapse and minor
+          delamination - were traced to the available depowdering environment and manual
           part handling, not the design. An industrial binder jetting setup with controlled
           depowdering and bottom-up build orientation would resolve both.
         </p>
@@ -160,10 +163,10 @@
         <p class="label" style="margin-bottom: 1rem;">Conceptual Design Prints</p>
         <div class="img-grid-3 reveal">
           <div class="img-item square"><img src="../images/heatsink_print_c1.png" alt="Conceptual print 1" /></div>
-          <div class="img-item square"><img src="../images/heatsink_print_c2.png" alt="Conceptual print 2 — warping" /></div>
-          <div class="img-item square"><img src="../images/heatsink_print_c3.png" alt="Conceptual print 3 — fanning" /></div>
+          <div class="img-item square"><img src="../images/heatsink_print_c2.png" alt="Conceptual print 2 - warping" /></div>
+          <div class="img-item square"><img src="../images/heatsink_print_c3.png" alt="Conceptual print 3 - fanning" /></div>
         </div>
-        <p class="img-caption">Conceptual design prints — warping along the front plane and fin fanning visible across specimens</p>
+        <p class="img-caption">Conceptual design prints - warping along the front plane and fin fanning visible across specimens</p>
       </div>
 
       <div style="margin-top: 2.5rem;">
@@ -173,7 +176,7 @@
           <div class="img-item square"><img src="../images/heatsink_print_f2.png" alt="Final design print 2" /></div>
           <div class="img-item square"><img src="../images/heatsink_print_f3.png" alt="Final design print 3" /></div>
         </div>
-        <p class="img-caption">Final design prints — support beams eliminated fanning; fin geometry holds form consistently across all three specimens</p>
+        <p class="img-caption">Final design prints - support beams eliminated fanning; fin geometry holds form consistently across all three specimens</p>
       </div>
     </div>
 
@@ -182,11 +185,11 @@
       <h2 class="section-title">7°C average reduction. Compact geometry outperforms a taller baseline.</h2>
       <div class="section-body">
         <p>
-          ANSYS steady-state thermal simulations applied a heat flux of 22,222 W/m² 
-          (representing a 20 W avionics chip) to the base of both heat sinks, with a 
+          ANSYS steady-state thermal simulations applied a heat flux of 22,222 W/m²
+          (representing a 20 W avionics chip) to the base of both heat sinks, with a
           convection coefficient of 40 W/m²·°C and ambient temperature of 30°C representing
           a forced-air cooled aircraft electronics bay. The final design maintained lower
-          temperatures throughout — approximately <strong>7°C cooler on average</strong>
+          temperatures throughout - approximately <strong>7°C cooler on average</strong>
           than the straight-fin baseline, which was 7 mm taller.
         </p>
         <p>
@@ -200,7 +203,7 @@
       </div>
       <div class="img-full reveal">
         <img src="../images/heatsink_thermal.png" alt="Thermal contour comparison" />
-        <p class="img-caption">Steady-state thermal contours — straight-fin baseline (left) vs. final wavy-fin design (right). Average temperature reduction: ~7°C.</p>
+        <p class="img-caption">Steady-state thermal contours - straight-fin baseline (left) vs. final wavy-fin design (right). Average temperature reduction: ~7°C.</p>
       </div>
     </div>
 
@@ -214,17 +217,17 @@
           The straight-fin baseline creates stagnant low-velocity regions between fins
           where air bypasses rather than penetrating the fin channels. The wavy-fin design
           forces airflow to repeatedly change direction, promoting turbulent mixing and
-          increasing local velocity within the channels — directly increasing convective
+          increasing local velocity within the channels - directly increasing convective
           heat transfer and explaining the thermal simulation results.
         </p>
       </div>
       <div class="img-full reveal" style="margin-top: 1.5rem;">
         <img src="../images/heatsink_velocity.png" alt="Velocity contour comparison" />
-        <p class="img-caption">Velocity magnitude (m/s) — straight-fin baseline shows flow bypass (left); wavy-fin design channels flow through the fins at higher velocity (right)</p>
+        <p class="img-caption">Velocity magnitude (m/s) - straight-fin baseline shows flow bypass (left); wavy-fin design channels flow through the fins at higher velocity (right)</p>
       </div>
       <div class="img-full reveal" style="margin-top: 2rem;">
         <img src="../images/heatsink_pathlines.png" alt="Pathline comparison" />
-        <p class="img-caption">Fluid pathlines — baseline shows laminar bypass (left); wavy-fin design produces turbulent mixing through the fin channels (right)</p>
+        <p class="img-caption">Fluid pathlines - baseline shows laminar bypass (left); wavy-fin design produces turbulent mixing through the fin channels (right)</p>
       </div>
     </div>
 
@@ -234,20 +237,9 @@
     <div class="takeaways-inner">
       <p class="takeaways-label">Reflection</p>
       <h2 class="takeaways-title">Key Takeaways</h2>
-      <ul class="takeaway-list">
-        <li class="takeaway-item reveal">
-          <span class="takeaway-num">01</span>
-          <p class="takeaway-text">Binder jetting enables thermal geometries that are not achievable conventionally — the wavy-fin performance advantage exists specifically because additive manufacturing made the geometry producible. The technology's value is not just in the printing but in unlocking designs that could not be considered before.</p>
-        </li>
-        <li class="takeaway-item reveal reveal-delay-1">
-          <span class="takeaway-num">02</span>
-          <p class="takeaway-text">Physical print failures from the conceptual iteration were more informative than simulation alone. Sintering-induced warping and fin fanning were not predicted by the thermal analysis — they were discovered through manufacturing, which then directly drove the design changes in the final iteration.</p>
-        </li>
-        <li class="takeaway-item reveal reveal-delay-2">
-          <span class="takeaway-num">03</span>
-          <p class="takeaway-text">The support beams that solved the fanning problem introduce a trade-off: they improve manufacturability but reduce the fin-to-air surface exposure and restrict the conduction path. In a production setting, the beams would be machined off after sintering — a workflow that should be planned into the design from the start.</p>
-        </li>
-      </ul>
+      <ul class="takeaway-list"><li class="takeaway-item reveal"><span class="takeaway-num">01</span><p class="takeaway-text"><strong>Project Takeaways.</strong> Thermal analysis supported the wavy-fin geometry, while six printed specimens across two iterations exposed warping and fin-fanning issues that drove manufacturing changes.</p></li>
+<li class="takeaway-item reveal"><span class="takeaway-num">02</span><p class="takeaway-text"><strong>What I Learned.</strong> I gained experience connecting thermal simulation with binder-jet design and sintering behavior. Physical print trials showed manufacturing effects that the thermal model did not capture.</p></li>
+<li class="takeaway-item reveal"><span class="takeaway-num">03</span><p class="takeaway-text"><strong>Future Work.</strong> Further work could remove temporary supports after sintering and measure thermal performance on a controlled test rig, comparing the manufactured geometry with the simulation.</p></li></ul>
     </div>
   </div>
 

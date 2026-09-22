@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Bicycle Brake Caliper — Rodrigo Diaz</title>
-  <link rel="stylesheet" href="../style.css" />
+  <title>Bicycle Brake Caliper - Rodrigo Diaz</title>
+  <link rel="stylesheet" href="../style.css?v=project-results-4" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 </head>
@@ -15,22 +15,37 @@
     <ul class="nav-links">
       <li><a href="../index.html" class="nav-home">Home</a></li>
       <li class="nav-dropdown">
-        <a href="../projects.html">Projects <span class="nav-dropdown-caret">▾</span></a>
-        <div class="nav-dropdown-menu">
-          <a href="../projects.html"><span class="nav-dropdown-num">All</span> All Projects</a>
-          <a href="f1-rear-wing-cfd.html"><span class="nav-dropdown-num">01</span> F1 Rear Wing CFD Analysis</a>
-          <a href="mars-rover.html"><span class="nav-dropdown-num">02</span> Mars Rover EDL Optimization</a>
-          <a href="dragonfly-rotorcraft.html"><span class="nav-dropdown-num">03</span> Dragonfly Rotorcraft Power Analysis</a>
-          <a href="nustars-airframe.html"><span class="nav-dropdown-num">04</span> Fiberglass Composite Airframe</a>
-          <a href="onboard-camera.html"><span class="nav-dropdown-num">05</span> Onboard Video System</a>
-          <a href="high-power-rocket.html"><span class="nav-dropdown-num">06</span> High-Power Rocket Build</a>
-          <a href="aircraft-wing.html"><span class="nav-dropdown-num">07</span> Aircraft Wing Structural Analysis</a>
-          <a href="gearbox-design.html"><span class="nav-dropdown-num">08</span> Two-Stage Gearbox Design</a>
-          <a href="bicycle-rim-vibration.html"><span class="nav-dropdown-num">09</span> Bicycle Rim Radial Vibration</a>
-          <a href="jack-in-a-box.html"><span class="nav-dropdown-num">10</span> Jack-in-a-Box Simulation</a>
-          <a href="heat-sink.html"><span class="nav-dropdown-num">11</span> Binder-Jet Heat Sink Design</a>
-          <a href="brake-caliper.html"><span class="nav-dropdown-num">12</span> Bicycle Brake Caliper</a>
-          <a href="marley-roller.html"><span class="nav-dropdown-num">13</span> Marley Floor Roller</a>
+        <button type="button" class="nav-projects-toggle" aria-expanded="false" aria-controls="project-menu">Projects <span class="nav-dropdown-caret" aria-hidden="true">▾</span></button>
+        <div class="nav-dropdown-menu" id="project-menu" hidden>
+          <div class="nav-project-group">
+            <button type="button" class="nav-group-toggle" aria-expanded="false" aria-controls="project-group-0">Flight Vehicles &amp; Systems<span aria-hidden="true">›</span></button>
+            <div class="nav-group-links" id="project-group-0" hidden>
+              <a href="quadcopter-frame.html">Quadcopter Design and Optimization</a>
+              <a href="nustars-airframe.html">Fiberglass Composite Airframe</a>
+              <a href="onboard-camera.html">Onboard Video System</a>
+              <a href="high-power-rocket.html">L1 Rocket</a>
+            </div>
+          </div>
+          <div class="nav-project-group">
+            <button type="button" class="nav-group-toggle" aria-expanded="false" aria-controls="project-group-1">Analysis &amp; Simulation<span aria-hidden="true">›</span></button>
+            <div class="nav-group-links" id="project-group-1" hidden>
+              <a href="f1-rear-wing-cfd.html">F1 Active Rear Wing Analysis</a>
+              <a href="aircraft-wing.html">Aircraft Wing Structural Analysis</a>
+              <a href="mars-rover.html">Mars Rover EDL Optimization</a>
+              <a href="dragonfly-rotorcraft.html">Dragonfly Rotorcraft Hover Power Analysis</a>
+            </div>
+          </div>
+          <div class="nav-project-group">
+            <button type="button" class="nav-group-toggle" aria-expanded="false" aria-controls="project-group-2">Mechanical Design &amp; Manufacturing<span aria-hidden="true">›</span></button>
+            <div class="nav-group-links" id="project-group-2" hidden>
+              <a href="brake-caliper.html">Bicycle Brake Caliper</a>
+              <a href="gearbox-design.html">Two-Stage Spur Gear Reduction Gearbox</a>
+              <a href="heat-sink.html">Binder-Jet Heat Sink Design</a>
+              <a href="bicycle-rim-vibration.html">Bicycle Rim Radial Vibration Analysis</a>
+              <a href="marley-roller.html">Marley Floor Roller</a>
+              <a href="jack-in-a-box.html">Jack-in-a-Box Simulation</a>
+            </div>
+          </div>
         </div>
       </li>
       <li><a href="../experience.html">Experience</a></li>
@@ -48,11 +63,11 @@
   <div class="project-hero">
     <div class="project-hero-inner">
       <div>
-        <p class="project-eyebrow reveal">12 · ME 240</p>
+        <p class="project-eyebrow reveal">ME 240</p>
         <h1 class="project-title reveal reveal-delay-1">Bicycle<br>Brake Caliper</h1>
         <p class="project-description reveal reveal-delay-2">
-          Full product development cycle for a bicycle brake caliper — needs analysis, 
-          Castigliano's method hand calculations, topology optimization, FEA, SLS 3D printing 
+          Full product development cycle for a bicycle brake caliper - needs analysis,
+          Castigliano's method hand calculations, topology optimization, FEA, SLS 3D printing
           in Nylon 12, and ISO 4210 compliance testing across two design iterations.
         </p>
         <div class="project-tags reveal reveal-delay-3">
@@ -64,23 +79,11 @@
         </div>
       </div>
       <div class="project-meta reveal reveal-delay-2">
-        <div class="meta-item">
-          <p class="meta-label">Role</p>
-          <p class="meta-value">Group Leader</p>
-        </div>
-        <div class="meta-item">
-          <p class="meta-label">Tools</p>
-          <p class="meta-value">Siemens NX · NX FEA · NX Topology Optimization</p>
-        </div>
-        <div class="meta-item">
-          <p class="meta-label">Material</p>
-          <p class="meta-value">Nylon 12, SLS 3D Printed</p>
-        </div>
-        <div class="meta-item">
-          <p class="meta-label">Standards</p>
-          <p class="meta-value">ISO 4210-2 &amp; ISO 4210-4</p>
-        </div>
-      </div>
+<h2 class="results-box-title">Final Results</h2>
+<div class="meta-item"><p class="meta-label">End Result</p><p class="meta-value">The final caliper stopped the bicycle in 13.3 m from 25 kph and reached 150 N bottom-out force.</p></div><div class="meta-item"><p class="meta-label">Stopping Distance</p><p class="meta-value">13.3 m from 25 kph</p></div>
+<div class="meta-item"><p class="meta-label">Bottom-Out Force</p><p class="meta-value">150 N</p></div>
+<div class="meta-item"><p class="meta-label">Physical Build</p><p class="meta-value">Two design iterations, printed in Nylon 12</p></div>
+<div class="meta-item"><p class="meta-label">Validation</p><p class="meta-value">ISO 4210-based testing</p></div></div>
     </div>
   </div>
 
@@ -91,16 +94,16 @@
       <h2 class="section-title">A brake caliper has to do one thing well: reliably stop a bicycle.</h2>
       <div class="section-body">
         <p>
-          This project ran the complete engineering design process end-to-end — defining 
-          quantitative performance targets from ISO standards and benchmarking, generating 
-          concepts through Castigliano's method hand calculations, running topology optimization 
-          and FEA in Siemens NX, fabricating in Nylon 12 via SLS, and physically testing under 
+          This project ran the complete engineering design process end-to-end - defining
+          quantitative performance targets from ISO standards and benchmarking, generating
+          concepts through Castigliano's method hand calculations, running topology optimization
+          and FEA in Siemens NX, fabricating in Nylon 12 via SLS, and physically testing under
           real conditions. The project spanned two complete design-build-test-iterate cycles.
         </p>
         <p>
-          The headline story: Iteration 1 passed five of six quantitative targets but failed 
-          at the one that actually mattered — it could not stop a bicycle. It had been 
-          over-optimized for mass at the direct expense of stiffness. Iteration 2 reversed 
+          The headline story: Iteration 1 passed five of six quantitative targets but failed
+          at the one that actually mattered - it could not stop a bicycle. It had been
+          over-optimized for mass at the direct expense of stiffness. Iteration 2 reversed
           those priorities entirely. It worked.
         </p>
       </div>
@@ -111,10 +114,10 @@
       <h2 class="section-title">Six quantitative metrics, defined before any geometry was drawn.</h2>
       <div class="section-body">
         <p>
-          The ideal stopping distance (13.38 m) was derived directly from the ISO 4210-2 
-          formula using m = 100 kg, v = 25 kph, μ = 0.6, and the caliper's own component 
-          geometry. Bottom-out force was derived from a Castigliano's method cable-pull 
-          displacement analysis — a hand-calculation cross-check performed before any FEA was run.
+          The ideal stopping distance (13.38 m) was derived directly from the ISO 4210-2
+          formula using m = 100 kg, v = 25 kph, μ = 0.6, and the caliper's own component
+          geometry. Bottom-out force was derived from a Castigliano's method cable-pull
+          displacement analysis - a hand-calculation cross-check performed before any FEA was run.
         </p>
       </div>
       <div class="table-wrap reveal" style="margin-top: 1.5rem;">
@@ -137,25 +140,25 @@
       <h2 class="section-title">Topology optimization identified two primary load paths.</h2>
       <div class="section-body">
         <p>
-          Design-space FEA applied a 100 N tension load at the brake cable holes, a pivot 
-          constraint at the pivot holes, and combined normal and shear loads at the brake pad 
-          contact locations. Topology optimization in NX identified the two primary load paths: 
+          Design-space FEA applied a 100 N tension load at the brake cable holes, a pivot
+          constraint at the pivot holes, and combined normal and shear loads at the brake pad
+          contact locations. Topology optimization in NX identified the two primary load paths:
           pivot hole → cable attachment, and pivot hole → brake pad contact point.
         </p>
         <p>
-          Stress singularities appeared around the pivot holes in both FEA and topology 
-          optimization results. These were correctly identified as numerical artifacts of the 
+          Stress singularities appeared around the pivot holes in both FEA and topology
+          optimization results. These were correctly identified as numerical artifacts of the
           idealized pivot constraint, not genuine failure predictions.
         </p>
       </div>
     </div>
 
     <div class="project-section reveal">
-      <p class="section-label">Iteration 1 — Mass-Minimized</p>
+      <p class="section-label">Iteration 1 - Mass-Minimized</p>
       <h2 class="section-title">Five of six targets passed. The one that matters most did not.</h2>
       <div class="section-body">
         <p>
-          Simple L-bracket geometry, deliberately thinned arms, prioritizing minimum mass 
+          Simple L-bracket geometry, deliberately thinned arms, prioritizing minimum mass
           and filament volume above all else.
         </p>
       </div>
@@ -172,16 +175,16 @@
           </tbody>
         </table>
       </div>
-      <p class="note" style="margin-top: 0.8rem;">The arms were simply too thin to generate sufficient braking force — stopping distance came in at more than triple the marginal limit.</p>
+      <p class="note" style="margin-top: 0.8rem;">The arms were simply too thin to generate sufficient braking force - stopping distance came in at more than triple the marginal limit.</p>
     </div>
 
     <div class="project-section reveal">
-      <p class="section-label">Iteration 2 — Full Redesign</p>
+      <p class="section-label">Iteration 2 - Full Redesign</p>
       <h2 class="section-title">Priorities reversed. Stiffness first.</h2>
       <div class="section-body">
         <p>
-          Material was deliberately concentrated at the brake pad contact points and pivot 
-          holes; arm cross-sections were substantially thickened; a truss-like structure was 
+          Material was deliberately concentrated at the brake pad contact points and pivot
+          holes; arm cross-sections were substantially thickened; a truss-like structure was
           introduced for the left caliper, with the right caliper made more robust throughout.
         </p>
       </div>
@@ -205,11 +208,11 @@
       <h2 class="section-title">13.3 m stopping distance. 150 N bottom-out force.</h2>
       <div class="section-body">
         <p>
-          The Iteration 2 calipers were printed in Nylon 12 via SLS and mounted to an actual 
-          bicycle for ISO 4210 compliance testing. In testing, they successfully stopped a 
-          bicycle cruising at 25 kph in 13.3 m — meeting the ideal stopping distance target — 
-          while producing a bottom-out force of 150 N, 50% above the 100 N ideal. The test 
-          directly confirmed that stiffness, not mass minimization, is the governing design 
+          The Iteration 2 calipers were printed in Nylon 12 via SLS and mounted to an actual
+          bicycle for ISO 4210 compliance testing. In testing, they successfully stopped a
+          bicycle cruising at 25 kph in 13.3 m - meeting the ideal stopping distance target -
+          while producing a bottom-out force of 150 N, 50% above the 100 N ideal. The test
+          directly confirmed that stiffness, not mass minimization, is the governing design
           requirement for a functional brake caliper.
         </p>
       </div>
@@ -221,20 +224,9 @@
     <div class="takeaways-inner">
       <p class="takeaways-label">Reflection</p>
       <h2 class="takeaways-title">Key Takeaways</h2>
-      <ul class="takeaway-list">
-        <li class="takeaway-item reveal">
-          <span class="takeaway-num">01</span>
-          <p class="takeaway-text">Five of six quantitative targets passing does not mean a design works. The one metric that defines the part's actual function — stopping distance — has to govern, even at the cost of every other metric.</p>
-        </li>
-        <li class="takeaway-item reveal reveal-delay-1">
-          <span class="takeaway-num">02</span>
-          <p class="takeaway-text">Stress singularities around the pivot holes in both FEA and topology optimization were correctly identified as numerical artifacts of the idealized constraint, not genuine failure predictions — a good example of engineering judgment layered on top of software output.</p>
-        </li>
-        <li class="takeaway-item reveal reveal-delay-2">
-          <span class="takeaway-num">03</span>
-          <p class="takeaway-text">The final design's high factor of safety indicates material overuse. Future work would use topology optimization not to arbitrarily cut weight, but to redistribute material more precisely — concentrating it near the pivot/pad contacts and removing it from low-stress side regions, with the specific goal of bringing cost back under the $24 marginal target.</p>
-        </li>
-      </ul>
+      <ul class="takeaway-list"><li class="takeaway-item reveal"><span class="takeaway-num">01</span><p class="takeaway-text"><strong>Project Takeaways.</strong> The second iteration reduced stopping distance from 46.48 m to 13.3 m and increased bottom-out force from 80 N to 150 N. The final $21.40 cost stayed below the $24 marginal target.</p></li>
+<li class="takeaway-item reveal"><span class="takeaway-num">02</span><p class="takeaway-text"><strong>What I Learned.</strong> I learned to prioritize braking function over minimum mass and to distinguish constraint-induced stress singularities from meaningful structural predictions. Building and testing both iterations connected the analysis to actual performance.</p></li>
+<li class="takeaway-item reveal"><span class="takeaway-num">03</span><p class="takeaway-text"><strong>Future Work.</strong> Further work could redistribute material around the pivot and pad contacts, reduce low-stress material, and repeat braking and durability tests while preserving the achieved performance.</p></li></ul>
     </div>
   </div>
 

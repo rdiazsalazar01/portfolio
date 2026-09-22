@@ -1,5 +1,5 @@
 /* ================================================
-   RODRIGO DIAZ — PORTFOLIO STYLESHEET
+   RODRIGO DIAZ - PORTFOLIO STYLESHEET
    Aesthetic: Warm Editorial · Precision Engineering
    ================================================ */
 
@@ -129,7 +129,7 @@ nav {
 .reveal-delay-4 { transition-delay: 0.45s; }
 
 /* ========================
-   HOME — HERO
+   HOME - HERO
    ======================== */
 .hero {
   min-height: 100vh; padding-top: var(--nav-h);
@@ -181,7 +181,7 @@ nav {
 .stat-lbl { font-family: var(--font-mono); font-size: 0.62rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--stone); margin-top: 0.3rem; }
 
 /* ========================
-   HOME — FEATURED / ALL
+   HOME - FEATURED / ALL
    ======================== */
 .featured-header { display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 3rem; }
 .view-all {
@@ -212,7 +212,7 @@ nav {
 .project-card:hover .card-arrow { transform: translate(4px, -4px); }
 
 /* ========================
-   HOME — ABOUT (dark)
+   HOME - ABOUT (dark)
    ======================== */
 .about-section { background: var(--charcoal); color: var(--cream); padding: 7rem 2.5rem; }
 .about-inner { max-width: var(--max-w); margin: 0 auto; display: grid; grid-template-columns: 1fr 2fr; gap: 5rem; align-items: start; }
@@ -244,7 +244,7 @@ footer { background: var(--charcoal); border-top: 1px solid rgba(255,255,255,0.0
 .page-hero-desc { font-size: 1.05rem; color: var(--charcoal-mid); max-width: 52ch; }
 
 /* ========================
-   PROJECT PAGE — LAYOUT
+   PROJECT PAGE - LAYOUT
    ======================== */
 .project-page { padding-top: var(--nav-h); }
 
@@ -443,3 +443,139 @@ footer { background: var(--charcoal); border-top: 1px solid rgba(255,255,255,0.0
    CENTERED IMAGE UTILITY
    ======================== */
 .img-centered { margin-left: auto; margin-right: auto; }
+
+
+/* Keep all navigation links reachable on narrow screens. */
+.nav-dropdown-menu { max-height: calc(100dvh - var(--nav-h) - 24px); overflow-y: auto; }
+@media (max-width: 600px) {
+  :root { --nav-h: 108px; }
+  nav { flex-direction: column; justify-content: center; gap: 0.65rem; padding: 0.6rem 1rem; }
+  .nav-logo { flex-shrink: 0; }
+  .nav-links { width: 100%; justify-content: space-between; gap: 0.35rem; }
+  .nav-links a, .nav-home { font-size: 0.75rem; }
+  .nav-resume { padding: 0.35rem 0.5rem; }
+  .nav-dropdown-menu { position: fixed; top: var(--nav-h); left: 1rem; right: 1rem; min-width: 0; transform: translateY(-8px); }
+  .nav-dropdown.open .nav-dropdown-menu { transform: translateY(0); }
+  .breadcrumb { flex-wrap: wrap; }
+}
+
+
+/* Project categories use the existing editorial palette and spacing. */
+.nav-projects-toggle, .nav-group-toggle {
+  font: inherit; color: var(--charcoal-mid); background: none; border: 0;
+  cursor: pointer; text-align: left;
+}
+.nav-projects-toggle { display: flex; align-items: center; gap: 0.35rem; font-size: 0.875rem; font-weight: 500; }
+.nav-projects-toggle:hover { color: var(--terracotta); }
+.nav-dropdown-menu { width: 365px; min-width: 0; }
+.nav-dropdown-menu[hidden], .nav-group-links[hidden] { display: none; }
+.nav-project-group + .nav-project-group { border-top: 1px solid var(--border); }
+.nav-group-toggle { display: flex; align-items: center; justify-content: space-between; gap: 1rem; width: 100%; padding: 1rem 1.2rem; font-size: 0.875rem; font-weight: 500; }
+.nav-group-toggle span { color: var(--terracotta); flex-shrink: 0; }
+.nav-group-toggle:hover, .nav-group-toggle[aria-expanded="true"] { background: var(--cream-dark); color: var(--terracotta); }
+.nav-group-links { padding: 0.25rem 0 0.6rem; }
+.nav-group-links a { padding: 0.7rem 1.2rem 0.7rem 1.8rem; border: 0; line-height: 1.5; }
+.nav-projects-toggle:focus-visible, .nav-group-toggle:focus-visible, .nav-group-links a:focus-visible { outline: 2px solid var(--terracotta); outline-offset: -3px; }
+@media (max-width: 600px) {
+  .nav-projects-toggle { font-size: 0.75rem; }
+  .nav-dropdown-menu { width: auto; }
+}
+
+
+/* Categories below Projects; project flyouts to the right. */
+@media (min-width: 601px) {
+  .nav-dropdown-menu {
+    left: var(--menu-left, 0px); top: 100%; right: auto;
+    width: min(330px, calc((100vw - 32px) / 2));
+    transform: none; overflow: visible; max-height: none;
+  }
+  .nav-dropdown.open .nav-dropdown-menu { transform: none; }
+  .nav-project-group { position: static; }
+  .nav-group-links {
+    position: absolute; left: 100%; top: -1px;
+    width: calc(100% + 2px); max-height: calc(100dvh - var(--nav-h) - 24px);
+    overflow-y: auto; padding: 0.3rem 0;
+    background: var(--warm-white); border: 1px solid var(--border);
+    box-shadow: 8px 12px 24px rgba(28,26,23,0.12);
+  }
+  .nav-group-links a { padding: 0.85rem 1.2rem; }
+}
+.nav-group-toggle span { font-size: 1.25rem; line-height: 1; }
+@media (max-width: 600px) {
+  .nav-group-toggle[aria-expanded="true"] span { transform: rotate(90deg); }
+}
+
+
+/* Standalone homepage skills, between featured projects and experience. */
+.home-skills { background: var(--charcoal); color: var(--cream); padding: 4rem 2.5rem; }
+.home-skills-inner { max-width: var(--max-w); margin: 0 auto; }
+.home-skills .skills-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 2rem; margin-top: 2rem; }
+@media (max-width: 960px) {
+  .home-skills .skills-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 600px) {
+  .home-skills { padding: 3rem 1.5rem; }
+  .home-skills .skills-grid { grid-template-columns: 1fr; }
+}
+
+
+/* Six featured projects, with a responsive three-column desktop layout. */
+.featured-projects-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media (max-width: 960px) { .featured-projects-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 600px) { .featured-projects-grid { grid-template-columns: 1fr; } }
+
+
+/* Project catalog shares the dropdown categories. */
+.project-catalog { max-width: var(--max-w); margin: 0 auto; padding: 0 2.5rem 5rem; }
+nav.catalog-jumps { position: static; height: auto; width: auto; display: flex; flex-direction: row; justify-content: flex-start; flex-wrap: wrap; gap: 0.75rem; padding: 0 0 2.5rem; background: none; border: 0; backdrop-filter: none; box-shadow: none; z-index: auto; }
+.catalog-jumps a { padding: 0.65rem 0.9rem; border: 1px solid var(--border); font-size: 0.8rem; color: var(--charcoal-mid); }
+.catalog-jumps a:hover, .catalog-jumps a:focus-visible { background: var(--charcoal); color: var(--cream); }
+.catalog-section { margin-bottom: 4rem; scroll-margin-top: calc(var(--nav-h) + 1.5rem); }
+.catalog-section:last-child { margin-bottom: 0; }
+.catalog-heading { border-top: 1px solid var(--border); padding: 1.75rem 0; }
+.catalog-heading .section-title { margin-bottom: 0.5rem; }
+.catalog-heading p { color: var(--stone); max-width: 65ch; font-size: 0.925rem; }
+.catalog-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.catalog-grid .card-body, .featured-projects-grid .card-body { padding: 1.5rem 1.5rem 3rem; }
+.drone-result-panel { display: flex; flex-direction: column; justify-content: center; align-items: flex-start; padding: 2rem; background: var(--charcoal); color: var(--cream); }
+.drone-result-value { font-family: var(--font-display); font-size: clamp(2.5rem, 4vw, 4rem); line-height: 1.1; }
+.drone-result-label { margin-top: 0.5rem; font-size: 0.9rem; }
+.drone-result-detail { margin-top: 1rem; font-family: var(--font-mono); font-size: 0.6rem; color: var(--terracotta-lt); }
+@media (max-width: 960px) { .catalog-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 600px) {
+  .project-catalog { padding: 0 1.5rem 3rem; }
+  .catalog-grid { grid-template-columns: 1fr; }
+  nav.catalog-jumps { gap: 0.5rem; }
+  .catalog-jumps a { width: 100%; }
+}
+
+
+.drone-figure { margin: 2rem 0; }
+.drone-figure img { width: 100%; height: auto; object-fit: contain; background: white; }
+.drone-image-grid .drone-figure { margin: 0; min-width: 0; }
+.drone-image-grid:not(:has(.drone-figure:not([hidden]))) { display: none; }
+[data-drone-figure][hidden], [data-drone-fallback][hidden] { display: none; }
+.drone-comparison-thumb img { object-fit: contain; }
+
+
+/* Compact CFD and structural-load evidence gallery. */
+.drone-loads-gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem; max-width: 800px; margin: 2rem auto; }
+.drone-loads-gallery .drone-figure { margin: 0; min-width: 0; }
+.drone-loads-gallery .drone-figure img { width: 100%; height: 220px; object-fit: contain; }
+.drone-loads-gallery:not(:has(.drone-figure:not([hidden]))) { display: none; }
+@media (max-width: 600px) {
+  .drone-loads-gallery { grid-template-columns: 1fr; max-width: 360px; }
+  .drone-loads-gallery .drone-figure img { height: 190px; }
+}
+
+/* Keep incomplete catalog rows left-aligned without empty gray cells. */
+.catalog-grid { background: transparent; }
+
+.home-intro-grid { grid-template-columns: 1.35fr 0.8fr; gap: 3rem; padding-top: 3rem; padding-bottom: 3rem; }
+.home-portrait { width: 100%; max-width: 360px; justify-self: end; }
+.home-portrait img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 75%; }
+.home-portrait .img-caption { text-align: left; }
+.takeaway-text strong { color: var(--warm-white); }
+@media (max-width: 960px) { .home-intro-grid { grid-template-columns: 1fr; } .home-portrait { justify-self: start; max-width: 320px; } }
+
+.results-box-title { font-family: var(--font-serif); font-size: 1.5rem; margin: 0 0 1.25rem; }

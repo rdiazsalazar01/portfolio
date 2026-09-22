@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>About - Rodrigo Diaz</title>
-  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="style.css?v=project-results-4" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 </head>
@@ -15,22 +15,37 @@
     <ul class="nav-links">
       <li><a href="index.html" class="nav-home">Home</a></li>
       <li class="nav-dropdown">
-        <a href="projects.html">Projects <span class="nav-dropdown-caret">▾</span></a>
-        <div class="nav-dropdown-menu">
-          <a href="projects.html"><span class="nav-dropdown-num">All</span> All Projects</a>
-          <a href="projects/f1-rear-wing-cfd.html"><span class="nav-dropdown-num">01</span> F1 Rear Wing CFD Analysis</a>
-          <a href="projects/mars-rover.html"><span class="nav-dropdown-num">02</span> Mars Rover EDL Optimization</a>
-          <a href="projects/dragonfly-rotorcraft.html"><span class="nav-dropdown-num">03</span> Dragonfly Rotorcraft Power Analysis</a>
-          <a href="projects/nustars-airframe.html"><span class="nav-dropdown-num">04</span> Fiberglass Composite Airframe</a>
-          <a href="projects/onboard-camera.html"><span class="nav-dropdown-num">05</span> Onboard Video System</a>
-          <a href="projects/high-power-rocket.html"><span class="nav-dropdown-num">06</span> High-Power Rocket Build</a>
-          <a href="projects/aircraft-wing.html"><span class="nav-dropdown-num">07</span> Aircraft Wing Structural Analysis</a>
-          <a href="projects/gearbox-design.html"><span class="nav-dropdown-num">08</span> Two-Stage Gearbox Design</a>
-          <a href="projects/bicycle-rim-vibration.html"><span class="nav-dropdown-num">09</span> Bicycle Rim Radial Vibration</a>
-          <a href="projects/jack-in-a-box.html"><span class="nav-dropdown-num">10</span> Jack-in-a-Box Simulation</a>
-          <a href="projects/heat-sink.html"><span class="nav-dropdown-num">11</span> Binder-Jet Heat Sink Design</a>
-          <a href="projects/brake-caliper.html"><span class="nav-dropdown-num">12</span> Bicycle Brake Caliper</a>
-          <a href="projects/marley-roller.html"><span class="nav-dropdown-num">13</span> Marley Floor Roller</a>
+        <button type="button" class="nav-projects-toggle" aria-expanded="false" aria-controls="project-menu">Projects <span class="nav-dropdown-caret" aria-hidden="true">▾</span></button>
+        <div class="nav-dropdown-menu" id="project-menu" hidden>
+          <div class="nav-project-group">
+            <button type="button" class="nav-group-toggle" aria-expanded="false" aria-controls="project-group-0">Flight Vehicles &amp; Systems<span aria-hidden="true">›</span></button>
+            <div class="nav-group-links" id="project-group-0" hidden>
+              <a href="projects/quadcopter-frame.html">Quadcopter Design and Optimization</a>
+              <a href="projects/nustars-airframe.html">Fiberglass Composite Airframe</a>
+              <a href="projects/onboard-camera.html">Onboard Video System</a>
+              <a href="projects/high-power-rocket.html">L1 Rocket</a>
+            </div>
+          </div>
+          <div class="nav-project-group">
+            <button type="button" class="nav-group-toggle" aria-expanded="false" aria-controls="project-group-1">Analysis &amp; Simulation<span aria-hidden="true">›</span></button>
+            <div class="nav-group-links" id="project-group-1" hidden>
+              <a href="projects/f1-rear-wing-cfd.html">F1 Active Rear Wing Analysis</a>
+              <a href="projects/aircraft-wing.html">Aircraft Wing Structural Analysis</a>
+              <a href="projects/mars-rover.html">Mars Rover EDL Optimization</a>
+              <a href="projects/dragonfly-rotorcraft.html">Dragonfly Rotorcraft Hover Power Analysis</a>
+            </div>
+          </div>
+          <div class="nav-project-group">
+            <button type="button" class="nav-group-toggle" aria-expanded="false" aria-controls="project-group-2">Mechanical Design &amp; Manufacturing<span aria-hidden="true">›</span></button>
+            <div class="nav-group-links" id="project-group-2" hidden>
+              <a href="projects/brake-caliper.html">Bicycle Brake Caliper</a>
+              <a href="projects/gearbox-design.html">Two-Stage Spur Gear Reduction Gearbox</a>
+              <a href="projects/heat-sink.html">Binder-Jet Heat Sink Design</a>
+              <a href="projects/bicycle-rim-vibration.html">Bicycle Rim Radial Vibration Analysis</a>
+              <a href="projects/marley-roller.html">Marley Floor Roller</a>
+              <a href="projects/jack-in-a-box.html">Jack-in-a-Box Simulation</a>
+            </div>
+          </div>
         </div>
       </li>
       <li><a href="experience.html">Experience</a></li>
@@ -54,12 +69,12 @@
       <h2 class="section-title" style="font-size: 1.35rem;">I love building things that fly</h2>
       <div class="section-body">
         <p>
-          I'm a mechanical engineering student at Northwestern University on the B.S./M.S. pathway, 
-          specializing in Aerospace. I expect to complete my bachelor's degree in March 2027 and my 
-          master's degree in June 2027. I love building things that fly, and I especially enjoy using 
-          FEA, CFD, and first-principles structural analysis to understand how flight hardware will 
-          behave before it is manufactured, tested, and launched. Most of the projects on this site 
-          follow that full arc: a real engineering question, quantitative analysis, a design decision, 
+          I'm a mechanical engineering student at Northwestern University on the B.S./M.S. pathway,
+          specializing in Aerospace. I expect to complete my bachelor's degree in March 2027 and my
+          master's degree in June 2027. I love building things that fly, and I especially enjoy using
+          FEA, CFD, and first-principles structural analysis to understand how flight hardware will
+          behave before it is manufactured, tested, and launched. Most of the projects on this site
+          follow that full arc: a real engineering question, quantitative analysis, a design decision,
           and a physical or computational result that can be evaluated honestly.
         </p>
       </div>
@@ -70,25 +85,25 @@
       <h2 class="section-title" style="font-size: 1.35rem;">Data, manufacturing, rocketry, product design, and research - each one added a layer</h2>
       <div class="section-body">
         <p>
-          My path here wasn't a straight line into aerospace. I started with two internships in 
-          financial planning and digital transformation at City National Bank of Florida, where I 
-          learned to work with data I didn't fully understand yet and turn it into something a decision 
-          maker could act on. From there I moved into manufacturing at a Saint-Gobain fiberglass plant, 
-          troubleshooting automated production equipment and learning that the people running a machine 
-          every day often know more about it than the drawings do. At Northwestern, NUStars gave me the 
-          opportunity to help build and launch full competition rockets for NASA Student Launch and IREC. 
-          I manufactured fiberglass flight structures, validated designs with FEA and CFD, and developed 
-          an onboard camera system that captured the team's first visual confirmation of active drag-system 
-          actuation. Then came product design at 
-          Tackform, building parametric CAD for vehicle-mounted hardware that had to survive real 
-          vibration and get manufactured by someone else. At Northwestern's FAST-AM Lab, I then 
-          completed independent research on vibration-assisted additive manufacturing - combining 
+          My path here wasn't a straight line into aerospace. I started with two internships in
+          financial planning and digital transformation at City National Bank of Florida, where I
+          learned to work with data I didn't fully understand yet and turn it into something a decision
+          maker could act on. From there I moved into manufacturing at a Saint-Gobain fiberglass plant,
+          troubleshooting automated production equipment and learning that the people running a machine
+          every day often know more about it than the drawings do. At Northwestern, NUStars gave me the
+          opportunity to help build and launch full competition rockets for NASA Student Launch and IREC.
+          I manufactured fiberglass flight structures, validated designs with FEA and CFD, and developed
+          an onboard camera system that captured the team's first visual confirmation of active drag-system
+          actuation. Then came product design at
+          Tackform, building parametric CAD for vehicle-mounted hardware that had to survive real
+          vibration and get manufactured by someone else. At Northwestern's FAST-AM Lab, I then
+          completed independent research on vibration-assisted additive manufacturing - combining
           mechanical design, CFD, and scientific software in one project.
         </p>
         <p>
-          Each step added a layer rather than replacing the last one: business judgment, data rigor, 
-          manufacturing intuition, flight-hardware experience, design-for-manufacturing discipline, and 
-          research-level scientific care. I try to bring all of it to every project, whether it's a class 
+          Each step added a layer rather than replacing the last one: business judgment, data rigor,
+          manufacturing intuition, flight-hardware experience, design-for-manufacturing discipline, and
+          research-level scientific care. I try to bring all of it to every project, whether it's a class
           assignment, a competition rocket, or something built for a real client with a tight budget.
         </p>
       </div>
@@ -98,7 +113,7 @@
       <p class="section-label">Tools I Work In</p>
       <h2 class="section-title" style="font-size: 1.35rem;">CAD, simulation, and code, applied to real hardware</h2>
       <div class="img-grid-3 reveal" style="margin-top: 0.5rem;">
-        <span class="tag tag-accent">ANSYS Mechanical &amp; Fluent</span>
+        <span class="tag">ANSYS Mechanical &amp; Fluent</span>
         <span class="tag">Siemens NX</span>
         <span class="tag">OnShape</span>
         <span class="tag">SolidWorks</span>
@@ -111,29 +126,16 @@
       </div>
     </div>
 
-    <div class="project-section reveal">
-      <p class="section-label">Outside the Lab</p>
-      <h2 class="section-title" style="font-size: 1.35rem;">NUStars, high-power rocketry, and whatever needs building next</h2>
-      <div class="section-body">
-        <p>
-          I'm a member of NUStars, Northwestern's rocketry team, where I've worked on airframe 
-          composites and onboard avionics for competition flights. I also serve as Academic 
-          Affairs Coordinator for Delta Tau Delta. Outside of team projects, I build 
-          and fly my own high-power rockets, and I like taking on independent design projects that 
-          don't come with a syllabus - a brake caliper that actually has to stop a bicycle, a roller 
-          built for an actual dance studio on an actual budget, a rim I hit with a hammer to figure out 
-          how stiff it really is. If it ends in real hardware, I'm interested.
-        </p>
-      </div>
-    </div>
+<div class="project-section reveal"><p class="section-label">Manufacturing</p><h2 class="section-title" style="font-size: 1.35rem;">From composite layups to machining and additive manufacturing</h2><div class="project-tags"><span class="tag">Composite Layup &amp; Vacuum Bagging</span><span class="tag">3D Printing</span><span class="tag">Wire-Laser DED</span><span class="tag">Binder Jetting</span><span class="tag">Bridgeport Mill</span><span class="tag">Waterjet</span><span class="tag">Laser Cutting</span></div></div>
+    <div class="project-section reveal"><p class="section-label">Outside the Lab</p><h2 class="section-title" style="font-size: 1.35rem;">Sports, strategy, and exploring somewhere new</h2><div class="section-body"><p>I enjoy playing tennis and soccer, following the NFL and NBA, and keeping up with fantasy football. I also like the strategy of poker and the chance to spend time with friends around a game.</p><p>Traveling and hiking are how I explore new places. I also have a 136-day Duolingo streak.</p></div></div>
 
     <div class="project-section reveal">
       <p class="section-label">Get in Touch</p>
       <h2 class="section-title" style="font-size: 1.35rem;">Always happy to talk about any of this in more depth</h2>
       <div class="section-body">
         <p>
-          If any of the work on this site is relevant to what you're doing, or you just want to talk 
-          through how something works, reach out - my contact info is in the footer below, and my 
+          If any of the work on this site is relevant to what you're doing, or you just want to talk
+          through how something works, reach out - my contact info is in the footer below, and my
           résumé and full project write-ups are linked throughout the site.
         </p>
       </div>

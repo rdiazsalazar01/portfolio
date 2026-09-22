@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Fiberglass Composite Airframe — Rodrigo Diaz</title>
-  <link rel="stylesheet" href="../style.css" />
+  <title>Fiberglass Composite Airframe - Rodrigo Diaz</title>
+  <link rel="stylesheet" href="../style.css?v=project-results-4" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 </head>
@@ -15,22 +15,37 @@
     <ul class="nav-links">
       <li><a href="../index.html" class="nav-home">Home</a></li>
       <li class="nav-dropdown">
-        <a href="../projects.html">Projects <span class="nav-dropdown-caret">▾</span></a>
-        <div class="nav-dropdown-menu">
-          <a href="../projects.html"><span class="nav-dropdown-num">All</span> All Projects</a>
-          <a href="f1-rear-wing-cfd.html"><span class="nav-dropdown-num">01</span> F1 Rear Wing CFD Analysis</a>
-          <a href="mars-rover.html"><span class="nav-dropdown-num">02</span> Mars Rover EDL Optimization</a>
-          <a href="dragonfly-rotorcraft.html"><span class="nav-dropdown-num">03</span> Dragonfly Rotorcraft Power Analysis</a>
-          <a href="nustars-airframe.html"><span class="nav-dropdown-num">04</span> Fiberglass Composite Airframe</a>
-          <a href="onboard-camera.html"><span class="nav-dropdown-num">05</span> Onboard Video System</a>
-          <a href="high-power-rocket.html"><span class="nav-dropdown-num">06</span> High-Power Rocket Build</a>
-          <a href="aircraft-wing.html"><span class="nav-dropdown-num">07</span> Aircraft Wing Structural Analysis</a>
-          <a href="gearbox-design.html"><span class="nav-dropdown-num">08</span> Two-Stage Gearbox Design</a>
-          <a href="bicycle-rim-vibration.html"><span class="nav-dropdown-num">09</span> Bicycle Rim Radial Vibration</a>
-          <a href="jack-in-a-box.html"><span class="nav-dropdown-num">10</span> Jack-in-a-Box Simulation</a>
-          <a href="heat-sink.html"><span class="nav-dropdown-num">11</span> Binder-Jet Heat Sink Design</a>
-          <a href="brake-caliper.html"><span class="nav-dropdown-num">12</span> Bicycle Brake Caliper</a>
-          <a href="marley-roller.html"><span class="nav-dropdown-num">13</span> Marley Floor Roller</a>
+        <button type="button" class="nav-projects-toggle" aria-expanded="false" aria-controls="project-menu">Projects <span class="nav-dropdown-caret" aria-hidden="true">▾</span></button>
+        <div class="nav-dropdown-menu" id="project-menu" hidden>
+          <div class="nav-project-group">
+            <button type="button" class="nav-group-toggle" aria-expanded="false" aria-controls="project-group-0">Flight Vehicles &amp; Systems<span aria-hidden="true">›</span></button>
+            <div class="nav-group-links" id="project-group-0" hidden>
+              <a href="quadcopter-frame.html">Quadcopter Design and Optimization</a>
+              <a href="nustars-airframe.html">Fiberglass Composite Airframe</a>
+              <a href="onboard-camera.html">Onboard Video System</a>
+              <a href="high-power-rocket.html">L1 Rocket</a>
+            </div>
+          </div>
+          <div class="nav-project-group">
+            <button type="button" class="nav-group-toggle" aria-expanded="false" aria-controls="project-group-1">Analysis &amp; Simulation<span aria-hidden="true">›</span></button>
+            <div class="nav-group-links" id="project-group-1" hidden>
+              <a href="f1-rear-wing-cfd.html">F1 Active Rear Wing Analysis</a>
+              <a href="aircraft-wing.html">Aircraft Wing Structural Analysis</a>
+              <a href="mars-rover.html">Mars Rover EDL Optimization</a>
+              <a href="dragonfly-rotorcraft.html">Dragonfly Rotorcraft Hover Power Analysis</a>
+            </div>
+          </div>
+          <div class="nav-project-group">
+            <button type="button" class="nav-group-toggle" aria-expanded="false" aria-controls="project-group-2">Mechanical Design &amp; Manufacturing<span aria-hidden="true">›</span></button>
+            <div class="nav-group-links" id="project-group-2" hidden>
+              <a href="brake-caliper.html">Bicycle Brake Caliper</a>
+              <a href="gearbox-design.html">Two-Stage Spur Gear Reduction Gearbox</a>
+              <a href="heat-sink.html">Binder-Jet Heat Sink Design</a>
+              <a href="bicycle-rim-vibration.html">Bicycle Rim Radial Vibration Analysis</a>
+              <a href="marley-roller.html">Marley Floor Roller</a>
+              <a href="jack-in-a-box.html">Jack-in-a-Box Simulation</a>
+            </div>
+          </div>
         </div>
       </li>
       <li><a href="../experience.html">Experience</a></li>
@@ -48,11 +63,11 @@
   <div class="project-hero">
     <div class="project-hero-inner">
       <div>
-        <p class="project-eyebrow reveal">04 — Rocketry · Composites · NUStars</p>
+        <p class="project-eyebrow reveal">Rocketry · Composites · NUStars</p>
         <h1 class="project-title reveal reveal-delay-1">Fiberglass<br>Composite Airframe</h1>
         <p class="project-description reveal reveal-delay-2">
-          Design and in-house manufacture of a fiberglass composite airframe and Von Karman 
-          nose cone for a transonic NASA Student Launch rocket — developed through six 
+          Design and in-house manufacture of a fiberglass composite airframe and Von Karman
+          nose cone for a transonic IREC 2026 rocket - developed through six
           vacuum-bagged layup iterations and validated with ANSYS FEA and Fluent CFD.
         </p>
         <div class="project-tags reveal reveal-delay-3">
@@ -65,31 +80,11 @@
         </div>
       </div>
       <div class="project-meta reveal reveal-delay-2">
-        <div class="meta-item">
-          <p class="meta-label">Organization</p>
-          <p class="meta-value">NUStars — Northwestern University Rocketry</p>
-        </div>
-        <div class="meta-item">
-          <p class="meta-label">Competition</p>
-          <p class="meta-value">Intercollegiate Rocket Engineering Competition (IREC) 2025–2026</p>
-        </div>
-        <div class="meta-item">
-          <p class="meta-label">Role</p>
-          <p class="meta-value">Airframe Subteam Member</p>
-        </div>
-        <div class="meta-item">
-          <p class="meta-label">Material</p>
-          <p class="meta-value">Biaxial E-glass · Aeropoxy Resin</p>
-        </div>
-        <div class="meta-item">
-          <p class="meta-label">Mandrel</p>
-          <p class="meta-value">PLA core + PVA outer shell</p>
-        </div>
-        <div class="meta-item">
-          <p class="meta-label">FEA Max Stress</p>
-          <p class="meta-value">7.23 × 10⁵ Pa at nose cone base</p>
-        </div>
-      </div>
+<h2 class="results-box-title">Final Results</h2>
+<div class="meta-item"><p class="meta-label">End Result</p><p class="meta-value">Manufactured a fiberglass airframe and nose cone that flew at IREC 2026 and met the specified thickness and modeled structural margin.</p></div><div class="meta-item"><p class="meta-label">Flight Result</p><p class="meta-value">Flown at IREC 2026 with NUStars</p></div>
+<div class="meta-item"><p class="meta-label">Layup Thickness</p><p class="meta-value">0.079 in, within ±0.010 in</p></div>
+<div class="meta-item"><p class="meta-label">Structural Margin</p><p class="meta-value">Factor of safety 1.5 at 530 lbf peak thrust</p></div>
+<div class="meta-item"><p class="meta-label">Manufacturing Development</p><p class="meta-value">Six vacuum-bagged layup iterations</p></div></div>
     </div>
   </div>
 
@@ -100,17 +95,17 @@
       <h2 class="section-title">Manufacture a structural, radio-transparent airframe entirely in-house.</h2>
       <div class="section-body">
         <p>
-          The NUStars rocket carries onboard electronics that depend on continuous radio 
-          communication with ground stations. Carbon fiber — the structurally obvious choice — 
-          was eliminated early because it blocks RF signals. Fiberglass provides adequate 
-          structural performance while remaining fully radio-transparent, making it the 
+          The NUStars rocket carries onboard electronics that depend on continuous radio
+          communication with ground stations. Carbon fiber - the structurally obvious choice -
+          was eliminated early because it blocks RF signals. Fiberglass provides adequate
+          structural performance while remaining fully radio-transparent, making it the
           correct material for this application despite being mechanically inferior to CFRP.
         </p>
         <p>
-          The Von Karman nose cone geometry was selected for its favorable transonic drag 
-          characteristics. The project focused on developing a reliable, repeatable 
-          vacuum-bagged layup process for both the cylindrical airframe tube and the 
-          Von Karman cone — achieving that repeatability required six build iterations.
+          The Von Karman nose cone geometry was selected for its favorable transonic drag
+          characteristics. The project focused on developing a reliable, repeatable
+          vacuum-bagged layup process for both the cylindrical airframe tube and the
+          Von Karman cone - achieving that repeatability required six build iterations.
         </p>
       </div>
     </div>
@@ -120,14 +115,14 @@
       <h2 class="section-title">Six layup iterations to establish a reliable vacuum-bagged composite process.</h2>
       <div class="section-body">
         <p>
-          <strong>Material:</strong> Biaxial woven E-glass sleeves provide balanced in-plane 
-          stiffness. Aeropoxy was selected as the matrix for its aerospace-grade mechanical 
-          properties and extended working time — critical for quality layup at this scale.
+          <strong>Material:</strong> Biaxial woven E-glass sleeves provide balanced in-plane
+          stiffness. Aeropoxy was selected as the matrix for its aerospace-grade mechanical
+          properties and extended working time - critical for quality layup at this scale.
         </p>
         <p>
-          <strong>Mandrel:</strong> A hybrid PLA structural core with a PVA sacrificial outer 
-          shell allowed the nose cone geometry to be 3D-printed, used as a layup mandrel, 
-          then dissolved in water — eliminating the demolding failures of earlier iterations. 
+          <strong>Mandrel:</strong> A hybrid PLA structural core with a PVA sacrificial outer
+          shell allowed the nose cone geometry to be 3D-printed, used as a layup mandrel,
+          then dissolved in water - eliminating the demolding failures of earlier iterations.
           Each test changed exactly one variable, making failure analysis tractable.
         </p>
       </div>
@@ -138,7 +133,7 @@
       </div>
       <div class="img-full reveal" style="margin-top: 1.5rem;">
         <img src="../images/airframe_vacuum.png" alt="Nose cone in vacuum bag during curing" />
-        <p class="img-caption">Final vacuum bag setup — layup → peel ply → perforated film → breather → sealed bag</p>
+        <p class="img-caption">Final vacuum bag setup - layup → peel ply → perforated film → breather → sealed bag</p>
       </div>
 
       <div class="table-wrap reveal" style="margin-top: 2rem;">
@@ -161,11 +156,11 @@
       <h2 class="section-title">FEA confirmed high safety factor with stress well within material limits.</h2>
       <div class="section-body">
         <p>
-          ANSYS Static Structural applied aerodynamic pressure loading to the nose cone 
-          geometry. Von Mises stress peaks near the base of the cone — where aerodynamic 
-          moment arm and wall curvature both contribute — reaching a maximum of 
-          <strong>7.23 × 10⁵ Pa</strong>. Total deformation is minimal: 
-          <strong>1.16 × 10⁻⁵ m</strong> maximum at the tip. Both values confirm 
+          ANSYS Static Structural applied aerodynamic pressure loading to the nose cone
+          geometry. Von Mises stress peaks near the base of the cone - where aerodynamic
+          moment arm and wall curvature both contribute - reaching a maximum of
+          <strong>7.23 × 10⁵ Pa</strong>. Total deformation is minimal:
+          <strong>1.16 × 10⁻⁵ m</strong> maximum at the tip. Both values confirm
           structural adequacy with significant margin.
         </p>
       </div>
@@ -178,7 +173,7 @@
           <img src="../images/airframe_fea_deform.png" alt="ANSYS total deformation" />
         </div>
       </div>
-      <p class="img-caption">Von Mises stress — max 7.23 × 10⁵ Pa at nose cone base (left) · Total deformation — max 1.16 × 10⁻⁵ m at tip (right)</p>
+      <p class="img-caption">Von Mises stress - max 7.23 × 10⁵ Pa at nose cone base (left) · Total deformation - max 1.16 × 10⁻⁵ m at tip (right)</p>
     </div>
 
     <div class="project-section reveal">
@@ -186,10 +181,10 @@
       <h2 class="section-title">CFD validated the Von Karman profile and confirmed acceptable stagnation heating at the aluminum tip.</h2>
       <div class="section-body">
         <p>
-          ANSYS Fluent CFD at transonic conditions confirmed smooth flow attachment along 
-          the Von Karman body — minimizing wave drag through the critical Mach regime. 
-          The temperature contour identifies aerodynamic heating concentrated at the 
-          stagnation point, confirming that the aluminum nose tip handles the highest 
+          ANSYS Fluent CFD at transonic conditions confirmed smooth flow attachment along
+          the Von Karman body - minimizing wave drag through the critical Mach regime.
+          The temperature contour identifies aerodynamic heating concentrated at the
+          stagnation point, confirming that the aluminum nose tip handles the highest
           thermal load while the fiberglass body remains within acceptable temperature bounds.
         </p>
       </div>
@@ -202,23 +197,22 @@
           <img src="../images/airframe_cfd_temp.png" alt="CFD temperature contour" />
         </div>
       </div>
-      <p class="img-caption">Velocity magnitude (m/s) — smooth flow attachment along nose body (left) · Temperature contour (K) — stagnation heating concentrated at aluminum tip (right)</p>
+      <p class="img-caption">Velocity magnitude (m/s) - smooth flow attachment along nose body (left) · Temperature contour (K) - stagnation heating concentrated at aluminum tip (right)</p>
     </div>
 
     <div class="project-section reveal">
       <p class="section-label">Final Result</p>
-      <h2 class="section-title">Flight-ready airframe with aluminum tip — ready for competition.</h2>
+      <h2 class="section-title">Composite airframe and nose cone flown at IREC 2026.</h2>
       <div class="section-body">
         <p>
-          The validated manufacturing process produced a flight-ready fiberglass nose cone 
-          with aluminum tip, integrated with the cylindrical airframe tube and coupler 
-          assembly. The final article flew at the NASA Student Launch competition in 
-          Huntsville, AL.
+          The validated manufacturing process produced a flight-ready fiberglass nose cone
+          with aluminum tip, integrated with the cylindrical airframe tube and coupler
+          assembly. The final article flew at IREC 2026.
         </p>
       </div>
       <div class="img-full reveal" style="max-width: 360px; margin: 2rem auto;">
-        <img src="../images/airframe_final.png" alt="Final fiberglass nose cone with aluminum tip — vertical photo" style="width:100%; height:auto;" />
-        <p class="img-caption">Final fiberglass composite nose cone with machined aluminum tip — flight configuration</p>
+        <img src="../images/airframe_final.png" alt="Final fiberglass nose cone with aluminum tip - vertical photo" style="width:100%; height:auto;" />
+        <p class="img-caption">Final fiberglass composite nose cone with machined aluminum tip - flight configuration</p>
       </div>
     </div>
 
@@ -231,15 +225,15 @@
       <ul class="takeaway-list">
         <li class="takeaway-item reveal">
           <span class="takeaway-num">01</span>
-          <p class="takeaway-text">Six iterations to land on a reliable process: layup → peel ply → perforated film → breather → bag. Each failure was informative — but only because each test changed exactly one variable. Systematic isolation is what made the failures useful rather than just frustrating.</p>
+          <p class="takeaway-text"><strong>Project Takeaways.</strong> Six layup iterations produced a manufacturable fiberglass airframe and nose cone that flew at IREC 2026. The final layup met the 0.079-inch thickness target within ±0.010 inch and the modeled structural margin.</p>
         </li>
         <li class="takeaway-item reveal reveal-delay-1">
           <span class="takeaway-num">02</span>
-          <p class="takeaway-text">The decision to use fiberglass over carbon fiber, while initially a constraint, was the right call — preserving radio transparency for avionics while reducing cost and enabling in-house manufacturing. Material selection that optimizes for all system requirements, not just structural performance, is a design skill in itself.</p>
+          <p class="takeaway-text"><strong>What I Learned.</strong> I gained hands-on experience with mandrel design, composite layup, vacuum-bagging stacks, and process troubleshooting. Changing one process variable at a time helped connect defects to their causes, while the fiberglass choice balanced structural needs, radio transparency, and cost.</p>
         </li>
         <li class="takeaway-item reveal reveal-delay-2">
           <span class="takeaway-num">03</span>
-          <p class="takeaway-text">Manufacturing constraints drove design decisions more than structural requirements did. The mandrel design, vacuum stack configuration, and epoxy working time shaped every aspect of the final process — which is how it works in practice, and why manufacturing knowledge matters as much as structural analysis knowledge.</p>
+          <p class="takeaway-text"><strong>Future Work.</strong> A useful next step would be to document process variability across additional layups and compare manufactured-part measurements with the structural model, using that evidence to improve repeatability.</p>
         </li>
       </ul>
     </div>

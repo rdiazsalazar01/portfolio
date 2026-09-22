@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quadcopter Design and Optimization - Rodrigo Diaz</title>
+  <meta name="description" content="A complete quadcopter design, analysis, build, and test project: CFD loading, structural verification, a 33% frame-volume reduction, and two flight-tested iterations." />
+  <link rel="stylesheet" href="../style.css?v=project-results-4" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+</head>
+<body class="project-page">
+  <nav>
+    <a href="../index.html" class="nav-logo">Rodrigo <span>Diaz</span></a>
+    <ul class="nav-links">
+      <li><a href="../index.html" class="nav-home">Home</a></li>
+      <li class="nav-dropdown">
+        <button type="button" class="nav-projects-toggle" aria-expanded="false" aria-controls="project-menu">Projects <span class="nav-dropdown-caret" aria-hidden="true">▾</span></button>
+        <div class="nav-dropdown-menu" id="project-menu" hidden>
+          <div class="nav-project-group">
+            <button type="button" class="nav-group-toggle" aria-expanded="false" aria-controls="project-group-0">Flight Vehicles &amp; Systems<span aria-hidden="true">›</span></button>
+            <div class="nav-group-links" id="project-group-0" hidden>
+              <a href="quadcopter-frame.html">Quadcopter Design and Optimization</a>
+              <a href="nustars-airframe.html">Fiberglass Composite Airframe</a>
+              <a href="onboard-camera.html">Onboard Video System</a>
+              <a href="high-power-rocket.html">L1 Rocket</a>
+            </div>
+          </div>
+          <div class="nav-project-group">
+            <button type="button" class="nav-group-toggle" aria-expanded="false" aria-controls="project-group-1">Analysis &amp; Simulation<span aria-hidden="true">›</span></button>
+            <div class="nav-group-links" id="project-group-1" hidden>
+              <a href="f1-rear-wing-cfd.html">F1 Active Rear Wing Analysis</a>
+              <a href="aircraft-wing.html">Aircraft Wing Structural Analysis</a>
+              <a href="mars-rover.html">Mars Rover EDL Optimization</a>
+              <a href="dragonfly-rotorcraft.html">Dragonfly Rotorcraft Hover Power Analysis</a>
+            </div>
+          </div>
+          <div class="nav-project-group">
+            <button type="button" class="nav-group-toggle" aria-expanded="false" aria-controls="project-group-2">Mechanical Design &amp; Manufacturing<span aria-hidden="true">›</span></button>
+            <div class="nav-group-links" id="project-group-2" hidden>
+              <a href="brake-caliper.html">Bicycle Brake Caliper</a>
+              <a href="gearbox-design.html">Two-Stage Spur Gear Reduction Gearbox</a>
+              <a href="heat-sink.html">Binder-Jet Heat Sink Design</a>
+              <a href="bicycle-rim-vibration.html">Bicycle Rim Radial Vibration Analysis</a>
+              <a href="marley-roller.html">Marley Floor Roller</a>
+              <a href="jack-in-a-box.html">Jack-in-a-Box Simulation</a>
+            </div>
+          </div>
+        </div>
+      </li>
+      <li><a href="../experience.html">Experience</a></li>
+      <li><a href="../about.html">About</a></li>
+      <li><a href="../Rodrigo_Diaz_Resume.pdf" target="_blank" class="nav-resume">Résumé ↗</a></li>
+    </ul>
+  </nav>
+  <div class="breadcrumb">
+    <a href="../index.html">Portfolio</a><span>→</span>
+    <a href="../projects.html">Projects</a><span>→</span>
+    <span>Quadcopter Design and Optimization</span>
+  </div>
+  <div class="project-hero">
+    <div class="project-hero-inner">
+      <div>
+        <p class="project-eyebrow reveal">Flight Systems</p>
+        <h1 class="project-title reveal reveal-delay-1">Quadcopter Design and Optimization</h1>
+        <p class="project-description reveal reveal-delay-2">From a functioning baseline aircraft to a redesigned, flight-tested quadcopter - combining nTop CFD, ANSYS structural analysis and topology optimization, 3D printing, and flight-system integration to reduce frame volume by 33%.</p>
+        <div class="project-tags reveal reveal-delay-3">
+          <span class="tag tag-accent">nTop CFD</span><span class="tag">ANSYS Mechanical</span><span class="tag">Topology Optimization</span><span class="tag">3D Printing</span><span class="tag">Betaflight</span>
+        </div>
+      </div>
+      <div class="project-meta reveal reveal-delay-2">
+<h2 class="results-box-title">Final Results</h2>
+<div class="meta-item"><p class="meta-label">End Result</p><p class="meta-value">Both quadcopters were built and flown; the redesigned frame used 33% less volume with a modeled safety factor above 2.</p></div>
+        <div class="meta-item"><p class="meta-label">Frame Volume</p><p class="meta-value">33% reduction</p></div>
+        <div class="meta-item"><p class="meta-label">Peak Modeled Stress</p><p class="meta-value">14.811 → 2.789 MPa</p></div>
+        <div class="meta-item"><p class="meta-label">Structural Margin</p><p class="meta-value">Factor of safety above 2 under the modeled load case</p></div>
+        <div class="meta-item"><p class="meta-label">Flight Testing</p><p class="meta-value">Both frame iterations successfully flown</p></div>
+      </div>
+    </div>
+  </div>
+  <div class="project-body">
+    <div class="project-section reveal">
+      <p class="section-label">Baseline Aircraft</p>
+      <h2 class="section-title">Build and fly a baseline, then use analysis to guide the redesign.</h2>
+      <div class="section-body">
+        <p>I started with an existing 3D-printable quadcopter frame from <strong>Thangs</strong>, printed it in PLA, and assembled the aircraft from individual propulsion, electronics, and flight-control components. The original frame was not my design; it provided the starting point for the engineering study.</p>
+        <p>After modeling the aerodynamic loading and analyzing the structure, I successfully flight-tested the baseline drone. I then used topology optimization to guide a new manufacturable frame, reanalyzed it, printed and assembled it, and successfully flew the redesigned aircraft.</p></div>
+<figure class="drone-figure" data-drone-figure hidden><img data-drone-image src="../images/drone_frames_comparison.jpg?v=2" alt="Physical baseline and redesigned quadcopter frames side by side" loading="lazy" /><figcaption class="img-caption">Physical frame comparison: baseline and redesigned frames.</figcaption></figure>
+    </div>
+    <div class="project-section reveal">
+      <p class="section-label">CFD &amp; Structural Loading</p>
+      <h2 class="section-title">Translate propeller-induced airflow into a frame pressure load.</h2>
+      <div class="section-body">
+        <p>In <strong>nTop</strong>, I modeled downward airflow through and around the frame using a three-dimensional velocity inlet above it at <strong>24 m/s</strong> and a pressure outlet below. The arms, motor mounts, and central body were inside the flow domain. nTop’s implicit, field-based geometry workflow helped handle the complex frame and surrounding domain.</p>
+        <p>After the CFD run, I used nTop’s <strong>Flow Analysis Results by Boundaries</strong> to extract the pressure at the frame. The numerical result was <strong>484.833 Pa</strong>, rounded here to <strong>484.8 Pa</strong>, and supplied the representative frame-pressure load for structural analysis. Motor thrust was a separate input to the ANSYS Mechanical model, alongside reaction torque, component weights, and structural displacement constraints.</p>
+        <div class="table-wrap"><table class="metrics-table">
+          <thead><tr><th scope="col">Structural Load</th><th scope="col">Applied Value</th></tr></thead>
+          <tbody>
+            <tr><td>CFD-derived frame pressure</td><td>484.833 Pa</td></tr>
+            <tr><td>Motor thrust</td><td>17.25 N per motor · 69.0 N total</td></tr>
+            <tr><td>Motor reaction torque</td><td>0.23 N·m per motor; direction matched propeller rotation</td></tr>
+            <tr><td>Battery weight</td><td>43 N</td></tr>
+            <tr><td>Electronics weight</td><td>1.04 N</td></tr>
+          </tbody>
+        </table></div></div>
+<div class="drone-loads-gallery">
+<figure class="drone-figure" data-drone-figure hidden><img data-drone-image src="../images/drone_cfd_setup.png" alt="nTop CFD setup showing propeller circles above the quadcopter frame" loading="lazy" /><figcaption class="img-caption">nTop CFD setup: propeller circles positioned above the drone frame.</figcaption></figure>
+<figure class="drone-figure" data-drone-figure hidden><img data-drone-image src="../images/drone_cfd_pressure.png" alt="nTop CFD pressure distribution" loading="lazy" /><figcaption class="img-caption">CFD pressure distribution in the flow domain.</figcaption></figure>
+<figure class="drone-figure" data-drone-figure hidden><img data-drone-image src="../images/drone_frame_pressure.png" alt="nTop Flow Analysis Results by Boundaries frame-pressure readout" loading="lazy" /><figcaption class="img-caption">Flow Analysis Results by Boundaries: pressure extracted at the frame, 484.833 Pa. This numerical readout supplies the structural pressure load.</figcaption></figure>
+<figure class="drone-figure" data-drone-figure hidden><img data-drone-image src="../images/drone_ansys_loads.png" alt="ANSYS structural loads and displacement boundary conditions" loading="lazy" /><figcaption class="img-caption">ANSYS structural load case, including frame pressure, motor loads, and component weights.</figcaption></figure>
+</div>
+    </div>
+    <div class="project-section reveal">
+      <p class="section-label">Topology Optimization &amp; Redesign</p>
+      <h2 class="section-title">Turn the load paths into a frame that can be printed and assembled.</h2>
+      <div class="section-body">
+        <p>ANSYS topology optimization identified low-utilization material in the baseline frame. I interpreted those results and designed a new manufacturable geometry with <strong>truss-like arms</strong>, removing material from lower-value regions while preserving the interfaces for motors, electronics, the battery, and flight-control hardware.</p>
+        <p>The raw topology result was a design guide, not the part sent to the printer. I also reinforced the motor-mount regions to approximately <strong>1.5 times their earlier thickness</strong>. The structural results reflect that complete redesign, including local reinforcement and changed geometry.</p></div>
+<div class="img-grid-2 drone-image-grid"><figure class="drone-figure" data-drone-figure hidden><img data-drone-image src="../images/drone_baseline.png" alt="SolidWorks view of the baseline quadcopter frame sourced from Thangs" loading="lazy" /><figcaption class="img-caption">Baseline frame shown in SolidWorks; original geometry sourced from Thangs.</figcaption></figure>
+<figure class="drone-figure" data-drone-figure hidden><img data-drone-image src="../images/drone_optimized.png" alt="SolidWorks view of the redesigned quadcopter frame" loading="lazy" /><figcaption class="img-caption">Redesigned frame shown in SolidWorks, with truss-like arms and reinforced motor mounts.</figcaption></figure></div>
+    </div>
+    <div class="project-section reveal">
+      <p class="section-label">Structural Verification</p>
+      <h2 class="section-title">33% less frame volume, with lower peak stress in the modeled load case.</h2>
+      <div class="section-body">
+        <p>Reanalysis reduced peak equivalent von Mises stress from <strong>14.811 MPa to 2.789 MPa</strong>, approximately 81%, while frame volume fell by 32.95%. The redesigned frame maintained a <strong>factor of safety above 2</strong> under the modeled flight-load case.</p>
+        <div class="table-wrap"><table class="metrics-table">
+          <thead><tr><th scope="col">Metric</th><th scope="col">Baseline</th><th scope="col">Redesigned</th></tr></thead>
+          <tbody>
+            <tr><td>Frame volume</td><td>139,303.61 mm³</td><td>93,401.18 mm³</td></tr>
+            <tr><td>Peak equivalent stress</td><td>14.811 MPa</td><td>2.789 MPa</td></tr>
+            <tr><td>Maximum total deformation</td><td>2.5655 mm</td><td>0.0038198 mm</td></tr>
+            <tr><td>Physical flight test</td><td>Successfully flown</td><td>Successfully flown</td></tr>
+          </tbody>
+        </table></div>
+        <p>Baseline maximum deformation occurred near the outer motor regions. The stress and deformation values are simulation results; the successful flights demonstrate that both builds operated, without establishing a measured in-flight stress or deformation correlation. For printed PLA, structural margin also depends on print orientation, layer adhesion, infill, filament, and print settings.</p></div>
+<div class="img-grid-2 drone-image-grid"><figure class="drone-figure" data-drone-figure hidden><img data-drone-image src="../images/drone_baseline_stress.png" alt="ANSYS baseline equivalent von Mises stress" loading="lazy" /><figcaption class="img-caption">Baseline peak equivalent stress: 14.811 MPa.</figcaption></figure>
+<figure class="drone-figure" data-drone-figure hidden><img data-drone-image src="../images/drone_optimized_stress.png" alt="ANSYS redesigned frame equivalent von Mises stress" loading="lazy" /><figcaption class="img-caption">Redesigned peak equivalent stress: 2.789 MPa.</figcaption></figure></div><div class="img-grid-2 drone-image-grid"><figure class="drone-figure" data-drone-figure hidden><img data-drone-image src="../images/drone_baseline_deformation.png" alt="ANSYS baseline total deformation" loading="lazy" /><figcaption class="img-caption">Baseline maximum total deformation: 2.5655 mm.</figcaption></figure>
+<figure class="drone-figure" data-drone-figure hidden><img data-drone-image src="../images/drone_optimized_deformation.png" alt="ANSYS redesigned frame total deformation" loading="lazy" /><figcaption class="img-caption">Redesigned maximum total deformation: 0.0038198 mm.</figcaption></figure></div><p class="img-caption">Read each plot’s legend and deformation scale independently; contour colors and displayed shape are not a shared comparison scale.</p>
+    </div>
+    <div class="project-section reveal">
+      <p class="section-label">Stiffness Tradeoff</p>
+      <h2 class="section-title">Lower volume came with reduced torsional stiffness.</h2>
+      <div class="section-body">
+        <p>A separate stiffness study under <strong>0.23 N·m</strong> motor reaction torque showed motor-mount Y rotation increasing from <strong>0.035325° to 0.054888°</strong>. Approximate torsional stiffness fell from <strong>373 to 240 N·m/rad</strong>, a decrease of about 36%.</p>
+        <p>The redesigned mount’s rotation remained small at approximately <strong>0.055°</strong>, but the reduction in torsional stiffness is an important part of the tradeoff. A separate vertical stiffness study showed lower motor-mount deformation in the redesigned frame. Together, these results show why the redesign needs to be assessed across loading directions rather than judged by peak stress alone.</p></div>
+    </div>
+    <div class="project-section reveal">
+      <p class="section-label">Hardware Integration &amp; Flight Testing</p>
+      <h2 class="section-title">Print the frame, integrate the flight system, and close the loop in flight.</h2>
+      <div class="section-body">
+        <p>I built both aircraft iterations from individual components: four brushless motors, 5-inch propellers, a four-in-one BLHeli_32 ESC, an F7 flight controller, an ELRS receiver, a BETAFPV LiteRadio 4 transmitter, and a 6S 22.2 V LiPo battery.</p>
+        <p>The build included mounting the motors and flight-control hardware; soldering motor wires, ESC and battery connections, the capacitor, and power wiring; and wiring the ELRS receiver. I bound the receiver and transmitter, configured the aircraft in <strong>Betaflight</strong>, calibrated controls, verified motor response and direction, set up arming, and installed the propellers.</p>
+        <p><strong>Both the baseline and redesigned frames were successfully flight-tested.</strong> The final result was a physically built and flown aircraft with a lower-volume frame, supported by aerodynamic loading estimates, structural analysis, and an explicit assessment of the stiffness tradeoff.</p></div>
+<figure class="drone-figure" data-drone-figure hidden><img data-drone-image src="../images/drone_electronics.png" alt="Annotated quadcopter assembly identifying motors, flight controller, ESC, receiver, capacitor, and battery connector" loading="lazy" /><figcaption class="img-caption">Labeled hardware integration: motors, flight controller, ESC, receiver, capacitor, and battery connector.</figcaption></figure>
+    </div>
+  </div>
+  <div class="takeaways-section">
+    <div class="takeaways-inner">
+      <p class="takeaways-label">Engineering Perspective</p>
+      <h2 class="takeaways-title">Key Takeaways</h2>
+      <ul class="takeaway-list">
+        <li class="takeaway-item reveal"><span class="takeaway-num">01</span><p class="takeaway-text"><strong>Project Takeaways.</strong> The redesign reduced frame volume by 33%, lowered modeled peak stress, and maintained a factor of safety above 2. Both frame iterations were built and successfully flown; torsional stiffness decreased and remained an explicit design tradeoff.</p></li>
+        <li class="takeaway-item reveal"><span class="takeaway-num">02</span><p class="takeaway-text"><strong>What I Learned.</strong> I gained experience translating topology results into manufacturable geometry, integrating propulsion and electronics, soldering the power system, and configuring Betaflight. Comparing loading directions showed why a lower peak stress does not imply higher stiffness in every mode.</p></li>
+        <li class="takeaway-item reveal"><span class="takeaway-num">03</span><p class="takeaway-text"><strong>Future Work.</strong> The next step is to make the quadcopter autonomous. This is planned development beyond the current manually piloted aircraft and will require further flight-control integration and testing.</p></li>
+      </ul>
+    </div>
+  </div>
+  <div class="project-nav">
+    <a href="high-power-rocket.html" class="project-nav-item"><span class="nav-dir">← Previous</span><span class="nav-proj-title">L1 Rocket</span></a>
+    <a href="aircraft-wing.html" class="project-nav-item next"><span class="nav-dir">Next →</span><span class="nav-proj-title">Aircraft Wing Structural Analysis</span></a>
+  </div>
+  <footer>
+    <div class="footer-inner">
+      <span class="footer-name">Rodrigo Diaz</span>
+      <ul class="footer-links">
+        <li><a href="https://www.linkedin.com/in/rodrigo-diaz-salazar/" target="_blank">LinkedIn ↗</a></li>
+        <li><a href="mailto:rdiazsalazar01@gmail.com">Email ↗</a></li>
+        <li><a href="../Rodrigo_Diaz_Resume.pdf" target="_blank">Résumé ↗</a></li>
+      </ul>
+      <span class="footer-copy">© 2025 Rodrigo Diaz</span>
+    </div>
+  </footer>
+  <script src="../shared.js"></script>
+</body>
+</html>

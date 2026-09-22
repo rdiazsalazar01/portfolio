@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Experience - Rodrigo Diaz</title>
-  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="style.css?v=project-results-4" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 </head>
@@ -15,22 +15,37 @@
     <ul class="nav-links">
       <li><a href="index.html" class="nav-home">Home</a></li>
       <li class="nav-dropdown">
-        <a href="projects.html">Projects <span class="nav-dropdown-caret">▾</span></a>
-        <div class="nav-dropdown-menu">
-          <a href="projects.html"><span class="nav-dropdown-num">All</span> All Projects</a>
-          <a href="projects/f1-rear-wing-cfd.html"><span class="nav-dropdown-num">01</span> F1 Rear Wing CFD Analysis</a>
-          <a href="projects/mars-rover.html"><span class="nav-dropdown-num">02</span> Mars Rover EDL Optimization</a>
-          <a href="projects/dragonfly-rotorcraft.html"><span class="nav-dropdown-num">03</span> Dragonfly Rotorcraft Power Analysis</a>
-          <a href="projects/nustars-airframe.html"><span class="nav-dropdown-num">04</span> Fiberglass Composite Airframe</a>
-          <a href="projects/onboard-camera.html"><span class="nav-dropdown-num">05</span> Onboard Video System</a>
-          <a href="projects/high-power-rocket.html"><span class="nav-dropdown-num">06</span> High-Power Rocket Build</a>
-          <a href="projects/aircraft-wing.html"><span class="nav-dropdown-num">07</span> Aircraft Wing Structural Analysis</a>
-          <a href="projects/gearbox-design.html"><span class="nav-dropdown-num">08</span> Two-Stage Gearbox Design</a>
-          <a href="projects/bicycle-rim-vibration.html"><span class="nav-dropdown-num">09</span> Bicycle Rim Radial Vibration</a>
-          <a href="projects/jack-in-a-box.html"><span class="nav-dropdown-num">10</span> Jack-in-a-Box Simulation</a>
-          <a href="projects/heat-sink.html"><span class="nav-dropdown-num">11</span> Binder-Jet Heat Sink Design</a>
-          <a href="projects/brake-caliper.html"><span class="nav-dropdown-num">12</span> Bicycle Brake Caliper</a>
-          <a href="projects/marley-roller.html"><span class="nav-dropdown-num">13</span> Marley Floor Roller</a>
+        <button type="button" class="nav-projects-toggle" aria-expanded="false" aria-controls="project-menu">Projects <span class="nav-dropdown-caret" aria-hidden="true">▾</span></button>
+        <div class="nav-dropdown-menu" id="project-menu" hidden>
+          <div class="nav-project-group">
+            <button type="button" class="nav-group-toggle" aria-expanded="false" aria-controls="project-group-0">Flight Vehicles &amp; Systems<span aria-hidden="true">›</span></button>
+            <div class="nav-group-links" id="project-group-0" hidden>
+              <a href="projects/quadcopter-frame.html">Quadcopter Design and Optimization</a>
+              <a href="projects/nustars-airframe.html">Fiberglass Composite Airframe</a>
+              <a href="projects/onboard-camera.html">Onboard Video System</a>
+              <a href="projects/high-power-rocket.html">L1 Rocket</a>
+            </div>
+          </div>
+          <div class="nav-project-group">
+            <button type="button" class="nav-group-toggle" aria-expanded="false" aria-controls="project-group-1">Analysis &amp; Simulation<span aria-hidden="true">›</span></button>
+            <div class="nav-group-links" id="project-group-1" hidden>
+              <a href="projects/f1-rear-wing-cfd.html">F1 Active Rear Wing Analysis</a>
+              <a href="projects/aircraft-wing.html">Aircraft Wing Structural Analysis</a>
+              <a href="projects/mars-rover.html">Mars Rover EDL Optimization</a>
+              <a href="projects/dragonfly-rotorcraft.html">Dragonfly Rotorcraft Hover Power Analysis</a>
+            </div>
+          </div>
+          <div class="nav-project-group">
+            <button type="button" class="nav-group-toggle" aria-expanded="false" aria-controls="project-group-2">Mechanical Design &amp; Manufacturing<span aria-hidden="true">›</span></button>
+            <div class="nav-group-links" id="project-group-2" hidden>
+              <a href="projects/brake-caliper.html">Bicycle Brake Caliper</a>
+              <a href="projects/gearbox-design.html">Two-Stage Spur Gear Reduction Gearbox</a>
+              <a href="projects/heat-sink.html">Binder-Jet Heat Sink Design</a>
+              <a href="projects/bicycle-rim-vibration.html">Bicycle Rim Radial Vibration Analysis</a>
+              <a href="projects/marley-roller.html">Marley Floor Roller</a>
+              <a href="projects/jack-in-a-box.html">Jack-in-a-Box Simulation</a>
+            </div>
+          </div>
         </div>
       </li>
       <li><a href="experience.html" class="nav-active">Experience</a></li>
@@ -41,81 +56,36 @@
 
   <div class="page-hero">
     <p class="page-hero-label reveal">Professional Experience</p>
-    <h1 class="page-hero-title reveal reveal-delay-1">Six Roles.<br><em style="font-style:italic; color:var(--terracotta);">One Throughline.</em></h1>
+    <h1 class="page-hero-title reveal reveal-delay-1">Seven Roles.<br><em style="font-style:italic; color:var(--terracotta);">One Throughline.</em></h1>
     <p class="page-hero-desc reveal reveal-delay-2">
-      Aerospace systems, mechanical design, manufacturing process engineering, data analysis, and 
-      additive manufacturing research - each role strengthened how I analyze, build, troubleshoot, 
+      Aerospace systems, mechanical design, manufacturing process engineering, data analysis, and
+      additive manufacturing research - each role strengthened Rodrigo’s ability to analyze, build, troubleshoot,
       and communicate engineering work.
     </p>
   </div>
 
   <div class="project-body">
 
+
+
+
     <!-- ROLE 1 -->
     <div class="project-section reveal">
       <p class="section-label">March 2026 - Present · Evanston, IL</p>
       <h2 class="section-title" style="font-size: 1.5rem;">Undergraduate Researcher</h2>
       <p style="color: var(--terracotta); font-weight: 600; margin-top: -0.5rem; margin-bottom: 1rem;">FAST-AM Lab, Northwestern University · Advisor: Professor Tao Sun</p>
-      <div class="section-body">
-        <p>
-          I conducted undergraduate research on wire-laser Directed Energy Deposition 
-          (DED), supported by a <strong>$4,500 McCormick Summer Undergraduate Research Award</strong> 
-          (the Robert and Barbara Feldmann Undergraduate Research Award) - funding I secured by 
-          developing an independent research proposal and experimental plan rather than simply joining 
-          an existing lab workflow. The work spans two research streams and sits at the intersection 
-          of mechanical design, fluid dynamics, materials science, vibrations, and scientific software 
-          development. I completed the fixture design, multiphysics modeling, high-speed imaging 
-          analysis, and supporting software described below.
-        </p>
-      </div>
+      <div class="section-body"><p>Rodrigo conducted undergraduate research on wire-laser Directed Energy Deposition of Inconel 718 in Northwestern’s FAST-AM Lab. He secured a <strong>$4,500 McCormick Summer Undergraduate Research Award</strong> through an independent research proposal and experimental plan, then completed fixture design, structural verification, multiphysics modeling, high-speed imaging analysis, and supporting software development.</p></div>
 
       <p class="section-label" style="margin-top: 2rem;">Research Stream 1 - Vibration-Assisted Wire-Laser DED</p>
-      <div class="section-body">
-        <p>
-          This stream investigated whether controlled low-frequency mechanical vibration applied to 
-          the substrate during wire-laser DED of Inconel 718 can change melt-pool fluid motion, 
-          solidification behavior, and grain morphology - specifically, whether vibrating near a 
-          relevant natural frequency can promote a more homogeneous, equiaxed grain structure instead 
-          of the directional, columnar structure conventional DED tends to produce. The experimental 
-          matrix spanned a baseline case plus 50, 200, 350, and 500 Hz.
-        </p>
-        <p>
-          A large share of this work was mechanical: designing a vibration fixture that could 
-          transmit lateral motion to a small metal substrate inside a laser deposition machine without 
-          disturbing the rest of the system. Early concepts that clamped directly to the machine's 
-          existing rigid jaw failed for a simple reason - a rigidly constrained plate absorbs the 
-          exact displacement the exciter is trying to create. The concept that solved this used a 
-          fixed aluminum base plate, a lighter moving plate connected through thin spring-steel 
-          flexures, allowing controlled lateral motion while isolating the rest of the machine.
-        </p>
-        <p>
-          In parallel, I built a multiphysics melt-pool model in <strong>ANSYS Fluent</strong> 
-          using Volume of Fluid multiphase modeling and custom C user-defined functions to implement 
-          a moving Gaussian laser heat source, wire mass/momentum addition, surface-tension-driven 
-          (Marangoni) flow, and vibration forcing. A major share of this work involved diagnosing 
-          numerical instability - Courant-number spikes, reverse flow at pressure outlets, and 
-          restart inconsistencies - and learning to distinguish a genuine physical result from a 
-          numerical artifact, ultimately converging on a stable adaptive time-step range between 
-          5×10⁻⁷ s and 5×10⁻⁵ s.
-        </p>
-      </div>
+      <div class="section-body"><p>Rodrigo characterized how substrate vibration at 50, 100, 200, and 300 Hz affected melt-pool oscillation during wire-laser directed energy deposition of Inconel 718. He used high-speed imaging to study melt-pool dynamics and electron backscatter diffraction (EBSD) to evaluate grain size and orientation, connecting the imposed vibration frequency to the resulting flow and grain structure.</p>
+<p>He engineered a flexure-guided vibration stage and verified its structure in ANSYS Mechanical under operating loads including 5 g lateral acceleration. The analysis showed a maximum deformation of 0.66 µm and a factor of safety of 2.4. The fixture design balanced dynamic compliance, repeatable substrate clamping, and clearance from the laser process.</p>
+<p>He developed a transient ANSYS Fluent Volume of Fluid model incorporating a moving laser heat source, wire feed, phase change, Marangoni flow, and variable-frequency forcing. Custom C user-defined functions supported the process and vibration inputs used to evaluate the effect of frequency on melt-pool flow.</p></div>
 
       <p class="section-label" style="margin-top: 2rem;">Research Stream 2 - Cavity &amp; Bubble Formation Analysis</p>
-      <div class="section-body">
-        <p>
-          I also investigated cavity and bubble formation in wire-laser DED by analyzing high-speed 
-          imaging to understand how cavities initiate, grow, and collapse, and how that behavior 
-          relates to bubble generation and potential trapped porosity - a mechanism that remains 
-          poorly characterized in this process. My contribution included frame-by-frame image analysis 
-          and developing a <strong>custom analysis tool</strong> to make that process faster and more 
-          consistent: bubble tracking with nearest-neighbor linking, polygon-based cavity boundary 
-          tracing, image contrast/ROI enhancement, and a unified data export format so a full analysis 
-          session can be resumed, reviewed, or shared.
-        </p>
-      </div>
+      <div class="section-body"><p>Rodrigo investigated cavity and bubble formation in wire-laser DED through frame-by-frame high-speed image analysis. He developed a custom analysis tool with nearest-neighbor bubble tracking, polygon-based cavity-boundary tracing, contrast and region-of-interest controls, and a unified data export format. The tool made analysis sessions easier to resume, review, and share while studying cavity initiation, growth, collapse, and potential trapped porosity.</p></div>
 
       <div class="img-grid-3 reveal" style="margin-top: 1.5rem;">
-        <span class="tag">ANSYS Fluent</span>
+        <span class="tag">ANSYS Fluent &amp; Mechanical</span><span class="tag">EBSD</span>
         <span class="tag">C UDFs</span>
         <span class="tag">Experimental Fixture Design</span>
         <span class="tag">High-Speed Imaging</span>
@@ -123,27 +93,24 @@
       </div>
     </div>
 
+    <div class="project-section reveal" id="lspace">
+      <p class="section-label">August 2026 - Present · Remote, U.S.</p>
+      <h2 class="section-title" style="font-size: 1.5rem;">Lead Systems Engineer</h2>
+      <p style="color: var(--terracotta); font-weight: 600; margin-top: -0.5rem; margin-bottom: 1rem;">NASA L’SPACE Mission Concept Academy</p>
+      <div class="section-body"><p>Through NASA L’SPACE Mission Concept Academy, Rodrigo led multidisciplinary development of a robotic lunar surface mission concept for exploration of permanently shadowed regions at the lunar south pole. His systems-engineering work spanned mechanical, electrical, thermal, and computer hardware disciplines.</p>
+<p>He integrated subsystem interfaces, science payload requirements, and mission constraints into the vehicle architecture. Siemens NX supported CAD and configuration work, while JMARS supported lunar remote-sensing analysis. Technical trade studies and risk assessment informed hardware selection and system-level design decisions. The work developed a mission concept, rather than a built or flown vehicle.</p></div>
+      <div class="img-grid-3 reveal" style="margin-top: 1.5rem;">
+        <span class="tag">Systems Engineering</span><span class="tag">Mission Architecture</span><span class="tag">Subsystem Integration</span><span class="tag">Trade Studies &amp; Risk Assessment</span><span class="tag">Siemens NX</span><span class="tag">JMARS</span>
+      </div>
+    </div>
+
     <!-- ROLE 2 -->
-    <div class="project-section reveal">
-      <p class="section-label">September 2024 - Present · Evanston, IL</p>
+    <div class="project-section reveal" id="nustars">
+      <p class="section-label">August 2024 - Present · Evanston, IL</p>
       <h2 class="section-title" style="font-size: 1.5rem;">Launch Vehicle Engineer</h2>
       <p style="color: var(--terracotta); font-weight: 600; margin-top: -0.5rem; margin-bottom: 1rem;">Northwestern University Space Technology and Rocketry Society (NUStars)</p>
-      <div class="section-body">
-        <p>
-          As a member of Northwestern's rocketry team, I helped design, manufacture, integrate, and 
-          launch competition vehicles for NASA Student Launch and the Intercollegiate Rocket 
-          Engineering Competition (IREC). Our 2025 NASA Student Launch team placed 
-          <strong>10th among more than 70 university teams</strong>.
-        </p>
-        <p>
-          My primary contributions included designing and manufacturing an in-house fiberglass 
-          composite airframe and Von Karman nose cone through six vacuum-bagged layup iterations, 
-          then validating the design with ANSYS Mechanical and Fluent. I also designed an aerodynamic 
-          onboard camera housing that captured the team's first in-flight visual confirmation of its 
-          active drag system actuating. Beyond those projects, I contributed to the hands-on work of 
-          building, integrating, testing, and preparing the team's rockets for competition launches.
-        </p>
-      </div>
+      <div class="section-body"><p>Rodrigo designed, manufactured, integrated, and tested flight hardware with NUStars for <strong>NASA Student Launch 2025 and IREC 2026</strong>. His fiberglass composite airframe and Von Karman nose cone flew at IREC 2026. The vacuum-bagged E-glass structure achieved a <strong>0.079-inch layup thickness within ±0.010 inch</strong>, with a factor of safety of <strong>1.5 at 530 lbf peak thrust</strong>.</p>
+<p>For NASA Student Launch 2025, he engineered a camera housing and integrated an onboard video system that recorded uninterrupted footage during test and competition flights. The design limited stability loss to <strong>below 0.1 caliber</strong> and was verified to a <strong>1.5 factor of safety at maximum dynamic pressure</strong>. The footage provided visual confirmation of active drag-system actuation.</p></div>
       <div class="img-grid-3 reveal" style="margin-top: 1.5rem;">
         <span class="tag">Launch Vehicle Integration</span>
         <span class="tag">Composite Manufacturing</span>
@@ -154,24 +121,11 @@
     </div>
 
     <div class="project-section reveal">
-      <p class="section-label">January 2026 - May 2026 · Chicago, IL</p>
+      <p class="section-label">January 2026 - March 2026 · Chicago, IL</p>
       <h2 class="section-title" style="font-size: 1.5rem;">Engineering Design Intern</h2>
       <p style="color: var(--terracotta); font-weight: 600; margin-top: -0.5rem; margin-bottom: 1rem;">Tackform</p>
-      <div class="section-body">
-        <p>
-          At Tackform, I moved into product-focused mechanical design - working on vehicle-mounted 
-          accessories and mounting hardware, including device mounts, fairleads, and seat-mounted 
-          support structures for modular in-vehicle workstations such as large laptop mounts. I 
-          designed and revised these systems in SolidWorks. Around 15 manufacturable components moved through my 
-          hands over the internship, each intended for real automotive use, not just a rendering.
-        </p>
-        <p>
-          Because these parts live on a moving vehicle, I had to design around vibration, repeated 
-          loading, and fastener load paths - not just static loading. I also applied DFMA principles 
-          throughout, since every part needed to actually be manufactured and assembled reliably by a 
-          third-party supplier, not just look correct in CAD.
-        </p>
-      </div>
+      <div class="section-body"><p>At Tackform, Rodrigo created <strong>10+ vehicle-mounted components</strong> in SolidWorks, including device mounts and fairleads. He designed around automotive vibration, fastener load paths, and vehicle interfaces.</p>
+<p>He built parametric CAD architectures to accommodate different device sizes and mounting configurations without rebuilding assemblies. Applying DFMA to components released for third-party manufacturing, he refined geometry, fastener interfaces, and assembly features to improve manufacturability and installation robustness.</p></div>
       <div class="img-grid-3 reveal" style="margin-top: 1.5rem;">
         <span class="tag">SolidWorks</span>
         <span class="tag">Mechanical Design</span>
@@ -186,54 +140,9 @@
       <p class="section-label">June 2025 - August 2025 · Kansas City, KS</p>
       <h2 class="section-title" style="font-size: 1.5rem;">Process Engineering Intern</h2>
       <p style="color: var(--terracotta); font-weight: 600; margin-top: -0.5rem; margin-bottom: 1rem;">CertainTeed, Saint-Gobain</p>
-      <div class="section-body">
-        <p>
-          My first plant-floor engineering role put me in charge of engineering support for the K12 
-          cold end at a fiberglass 
-          insulation facility generating more than $300,000 per day in product value - an environment 
-          where a small equipment failure could create significant downtime fast. I worked directly 
-          with nodulators, automated baggers, compression rams, conveyors, robotic stacking systems, 
-          and date-coding equipment, performing root-cause analysis on recurring mechanical and 
-          pneumatic failures. By learning how the entire cold-end process behaved, I identified 
-          opportunities to improve reliability, throughput, maintainability, and day-to-day operation 
-          across several projects.
-        </p>
-        <p>
-          The operators and maintenance technicians who ran the line every day often understood its 
-          behavior better than the drawings could show. I learned to treat their pattern recognition 
-          as engineering evidence and combine it with direct observation, equipment data, and 
-          mechanical analysis when diagnosing problems and developing improvements.
-        </p>
-      </div>
-
-      <p class="section-label" style="margin-top: 2rem;">Date-Coder Redesign</p>
-      <div class="section-body">
-        <p>
-          My primary project addressed a recurring date-coding and product-traceability issue on the 
-          line. I studied the physical layout, product path, and operating sequence, gathered input 
-          from operators and technicians who dealt with the problem daily, and developed a revised 
-          date-coder placement in OnShape - incorporating a UV detector and photocell arrangement, 
-          and accounting for maintenance access and the plant's management-of-change process. I 
-          coordinated the redesign's implementation across <strong>four bagger lines</strong>.
-        </p>
-        <p>
-          The result: approximately a <strong>5% reduction in downtime</strong>, recovering roughly 
-          <strong>$2,000 per day</strong> in production output.
-        </p>
-      </div>
-
-      <p class="section-label" style="margin-top: 2rem;">Capital Upgrade Support</p>
-      <div class="section-body">
-        <p>
-          I also supported approximately <strong>$2.2 million</strong> in bagger-system capital 
-          upgrades - reviewing equipment layouts, sourcing components in SAP, comparing vendor 
-          quotations, and evaluating installation, operator access, and maintenance serviceability to 
-          make sure new equipment would actually integrate with existing plant operations. I gained 
-          hands-on experience with lockout/tagout, management of change, and 5S, and learned firsthand 
-          that safety, guarding, and serviceability have to be designed in from the start - not added 
-          on after the fact.
-        </p>
-      </div>
+      <div class="section-body"><p>At CertainTeed, Rodrigo supported the cold-end section of a fiberglass insulation production line generating <strong>over $300,000 per day</strong> in product value. He investigated mechanical and pneumatic failures, working with operators and maintenance technicians to restore production and maintain quality.</p>
+<p>He diagnosed recurring date-coder failures and led a placement redesign supported by Onshape layout drawings. Implementation across <strong>four bagger lines</strong> reduced unplanned downtime by approximately <strong>5%</strong> and recovered about <strong>$2,000 per day</strong> in output.</p>
+<p>He also supported approximately <strong>$2.2 million</strong> in bagger-system upgrades by sourcing components in SAP, developing layouts, and comparing vendor quotations to improve safety and serviceability.</p></div>
       <div class="img-grid-3 reveal" style="margin-top: 1.5rem;">
         <span class="tag">Root-Cause Analysis</span>
         <span class="tag">Mechanical &amp; Pneumatic Troubleshooting</span>
@@ -247,26 +156,10 @@
     <!-- ROLE 4 -->
     <div class="project-section reveal">
       <p class="section-label">June 2024 - August 2024 · Miami, FL</p>
-      <h2 class="section-title" style="font-size: 1.5rem;">Digital Transformation Summer Analyst</h2>
+      <h2 class="section-title" style="font-size: 1.5rem;">Data Analysis Intern</h2>
       <p style="color: var(--terracotta); font-weight: 600; margin-top: -0.5rem; margin-bottom: 1rem;">City National Bank of Florida</p>
-      <div class="section-body">
-        <p>
-          I returned to City National Bank for a second summer in a more technical role, supporting 
-          workforce planning, cost modeling, client-data analysis, and business intelligence reporting. 
-          I used SQL not only to extract, merge, clean, and validate client records, but also to analyze 
-          customer behavior and build repeatable models for managers across the bank. I regularly 
-          translated ad hoc questions from senior leaders into structured datasets, Excel models, and 
-          Qlik analyses they could use for planning and decision-making.
-        </p>
-        <p>
-          My largest independent analysis evaluated whether the bank should expand into the 
-          small-business lending market, complementing its existing focus on larger loans. I combined 
-          internal client and portfolio data with external market research, segmented the opportunity, 
-          and built revenue, cost, and profitability models to test the business case under different 
-          assumptions. I then presented the proposed market strategy and financial outlook to 
-          leadership, turning an open-ended growth question into a traceable, quantitative recommendation.
-        </p>
-      </div>
+      <div class="section-body"><p>Rodrigo analyzed and consolidated hundreds of records across multiple data sources using SQL, Excel, and Qlik. He developed forecasting and cost models to identify trends and quantify operating drivers across a <strong>$16 billion bank</strong>.</p>
+<p>His work connected data validation, workforce planning, and business intelligence reporting, translating operational questions into structured datasets and models that managers could use for decisions.</p></div>
       <div class="img-grid-3 reveal" style="margin-top: 1.5rem;">
         <span class="tag">SQL</span>
         <span class="tag">Qlik</span>
@@ -281,22 +174,8 @@
       <p class="section-label">June 2023 - August 2023 · Miami, FL</p>
       <h2 class="section-title" style="font-size: 1.5rem;">Financial Planning and Analysis Intern</h2>
       <p style="color: var(--terracotta); font-weight: 600; margin-top: -0.5rem; margin-bottom: 1rem;">City National Bank of Florida</p>
-      <div class="section-body">
-        <p>
-          My first professional internship was outside mechanical engineering entirely, but it built 
-          a foundation I still use: turning raw performance data into a decision someone can actually 
-          act on. I evaluated the performance of individual bank branches, diagnosed why certain 
-          locations were underperforming, and helped build structured turnaround plans - considering 
-          operating costs, revenue, employee productivity, and branch efficiency against internal 
-          targets.
-        </p>
-        <p>
-          The real skill wasn't spotting that a number was low - it was distinguishing symptoms from 
-          root causes, prioritizing which gap actually mattered most, and packaging findings into a 
-          sequence of actions a branch manager could implement, using Excel as the central tool for 
-          organizing and presenting the analysis.
-        </p>
-      </div>
+      <div class="section-body"><p>Rodrigo evaluated individual bank-branch performance and developed structured turnaround plans addressing operating costs, revenue, employee productivity, and efficiency against internal targets.</p>
+<p>He used Excel to organize the analysis, distinguish underlying causes from performance symptoms, and present practical priorities for branch managers.</p></div>
       <div class="img-grid-3 reveal" style="margin-top: 1.5rem;">
         <span class="tag">Financial Planning &amp; Analysis</span>
         <span class="tag">Excel</span>

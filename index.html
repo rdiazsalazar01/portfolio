@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Rodrigo Diaz — Mechanical Engineering Portfolio</title>
-  <link rel="stylesheet" href="style.css" />
+  <title>Rodrigo Diaz - Mechanical Engineering Portfolio</title>
+  <link rel="stylesheet" href="style.css?v=project-results-4" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 </head>
@@ -15,22 +15,37 @@
     <ul class="nav-links">
       <li><a href="index.html" class="nav-home">Home</a></li>
       <li class="nav-dropdown">
-        <a href="projects.html">Projects <span class="nav-dropdown-caret">▾</span></a>
-        <div class="nav-dropdown-menu">
-          <a href="projects.html"><span class="nav-dropdown-num">All</span> All Projects</a>
-          <a href="projects/f1-rear-wing-cfd.html"><span class="nav-dropdown-num">01</span> F1 Rear Wing CFD Analysis</a>
-          <a href="projects/mars-rover.html"><span class="nav-dropdown-num">02</span> Mars Rover EDL Optimization</a>
-          <a href="projects/dragonfly-rotorcraft.html"><span class="nav-dropdown-num">03</span> Dragonfly Rotorcraft Power Analysis</a>
-          <a href="projects/nustars-airframe.html"><span class="nav-dropdown-num">04</span> Fiberglass Composite Airframe</a>
-          <a href="projects/onboard-camera.html"><span class="nav-dropdown-num">05</span> Onboard Video System</a>
-          <a href="projects/high-power-rocket.html"><span class="nav-dropdown-num">06</span> High-Power Rocket Build</a>
-          <a href="projects/aircraft-wing.html"><span class="nav-dropdown-num">07</span> Aircraft Wing Structural Analysis</a>
-          <a href="projects/gearbox-design.html"><span class="nav-dropdown-num">08</span> Two-Stage Gearbox Design</a>
-          <a href="projects/bicycle-rim-vibration.html"><span class="nav-dropdown-num">09</span> Bicycle Rim Radial Vibration</a>
-          <a href="projects/jack-in-a-box.html"><span class="nav-dropdown-num">10</span> Jack-in-a-Box Simulation</a>
-          <a href="projects/heat-sink.html"><span class="nav-dropdown-num">11</span> Binder-Jet Heat Sink Design</a>
-          <a href="projects/brake-caliper.html"><span class="nav-dropdown-num">12</span> Bicycle Brake Caliper</a>
-          <a href="projects/marley-roller.html"><span class="nav-dropdown-num">13</span> Marley Floor Roller</a>
+        <button type="button" class="nav-projects-toggle" aria-expanded="false" aria-controls="project-menu">Projects <span class="nav-dropdown-caret" aria-hidden="true">▾</span></button>
+        <div class="nav-dropdown-menu" id="project-menu" hidden>
+          <div class="nav-project-group">
+            <button type="button" class="nav-group-toggle" aria-expanded="false" aria-controls="project-group-0">Flight Vehicles &amp; Systems<span aria-hidden="true">›</span></button>
+            <div class="nav-group-links" id="project-group-0" hidden>
+              <a href="projects/quadcopter-frame.html">Quadcopter Design and Optimization</a>
+              <a href="projects/nustars-airframe.html">Fiberglass Composite Airframe</a>
+              <a href="projects/onboard-camera.html">Onboard Video System</a>
+              <a href="projects/high-power-rocket.html">L1 Rocket</a>
+            </div>
+          </div>
+          <div class="nav-project-group">
+            <button type="button" class="nav-group-toggle" aria-expanded="false" aria-controls="project-group-1">Analysis &amp; Simulation<span aria-hidden="true">›</span></button>
+            <div class="nav-group-links" id="project-group-1" hidden>
+              <a href="projects/f1-rear-wing-cfd.html">F1 Active Rear Wing Analysis</a>
+              <a href="projects/aircraft-wing.html">Aircraft Wing Structural Analysis</a>
+              <a href="projects/mars-rover.html">Mars Rover EDL Optimization</a>
+              <a href="projects/dragonfly-rotorcraft.html">Dragonfly Rotorcraft Hover Power Analysis</a>
+            </div>
+          </div>
+          <div class="nav-project-group">
+            <button type="button" class="nav-group-toggle" aria-expanded="false" aria-controls="project-group-2">Mechanical Design &amp; Manufacturing<span aria-hidden="true">›</span></button>
+            <div class="nav-group-links" id="project-group-2" hidden>
+              <a href="projects/brake-caliper.html">Bicycle Brake Caliper</a>
+              <a href="projects/gearbox-design.html">Two-Stage Spur Gear Reduction Gearbox</a>
+              <a href="projects/heat-sink.html">Binder-Jet Heat Sink Design</a>
+              <a href="projects/bicycle-rim-vibration.html">Bicycle Rim Radial Vibration Analysis</a>
+              <a href="projects/marley-roller.html">Marley Floor Roller</a>
+              <a href="projects/jack-in-a-box.html">Jack-in-a-Box Simulation</a>
+            </div>
+          </div>
         </div>
       </li>
       <li><a href="experience.html">Experience</a></li>
@@ -42,22 +57,17 @@
   <!-- HERO -->
   <section class="hero">
     <div class="hero-bg"></div>
-    <div class="hero-inner" style="grid-template-columns: 1fr;">
+    <div class="hero-inner home-intro-grid">
       <div class="hero-content" style="max-width: 780px;">
         <p class="hero-eyebrow reveal">Northwestern University · Mechanical Engineering BS/MS · Aerospace Concentration</p>
         <h1 class="hero-name reveal reveal-delay-1">Rodrigo<br><em>Diaz</em></h1>
-        <p class="hero-desc reveal reveal-delay-2">
-          Pursuing a combined bachelor's and master's in Mechanical Engineering at Northwestern 
-          with an Aerospace Concentration. My work spans CFD and aerodynamics, structural and 
-          machine design, dynamics and vibrations, and hands-on manufacturing — from transient 
-          F1 wing CFD and Mars rover descent optimization to in-house fiberglass rocket airframes 
-          and a gearbox sized down to the last bearing.
-        </p>
+        <p class="hero-desc reveal reveal-delay-2">I'm pursuing a combined bachelor's and master's in Mechanical Engineering at Northwestern, with a focus on aerospace systems and manufacturing. I turn analysis into working hardware: redesigned quadcopters that fly, composite rocket structures flown at IREC, and onboard systems tested in competition. My work also includes transient aerodynamics, lunar mission concept development, and research on vibration-assisted metal additive manufacturing.</p>
         <div class="hero-cta reveal reveal-delay-3">
           <a href="projects.html" class="btn-primary">View Projects</a>
           <a href="Rodrigo_Diaz_Resume.pdf" target="_blank" class="btn-secondary">Download Résumé</a>
         </div>
       </div>
+      <figure class="home-portrait"><img src="images/rocket_with_me.jpg" alt="Rodrigo beside his completed L1 rocket at the launch field" fetchpriority="high" /><figcaption class="img-caption">With the L1 rocket at the launch field.</figcaption></figure>
     </div>
   </section>
 
@@ -68,102 +78,140 @@
         <div>
           <p class="label">Engineering Work</p>
           <h2 style="margin-top: 0.5rem;">Featured Projects</h2>
-          <p style="margin-top: 0.6rem; font-size: 0.875rem; color: var(--stone);">A few of thirteen. Click any project for full details, images, and analysis.</p>
+          <p style="margin-top: 0.6rem; font-size: 0.875rem; color: var(--stone);">A few of fourteen. Click any project for full details, images, and analysis.</p>
         </div>
       </div>
-      <div class="projects-grid">
+      <div class="projects-grid featured-projects-grid">
+        <a href="projects/quadcopter-frame.html" class="project-card reveal">
+      <div class="card-img"><img src="images/thumb_drone.jpg?v=2" alt="Completed optimized quadcopter" loading="lazy" /></div>
+      <div class="card-body">
+        <p class="card-number">Design · Analysis · Build · Test</p>
+        <h3 class="card-title">Quadcopter Design and Optimization</h3>
+        <p class="card-desc">CFD-informed loading, topology-guided redesign, and complete flight-system integration - 33% lower frame volume, with both the baseline and redesigned aircraft built and successfully flown.</p>
+        <div class="card-tags"><span class="tag">nTop CFD</span><span class="tag">ANSYS Mechanical</span><span class="tag">Flight Testing</span></div>
+      </div>
+      <span class="card-arrow">↗</span>
+    </a>
+
+        <a href="projects/high-power-rocket.html" class="project-card reveal reveal-delay-1">
+      <div class="card-img"><img src="images/thumb_rocket.png" alt="L1 Rocket" loading="lazy" /></div>
+      <div class="card-body">
+        <p class="card-number">Independent Build</p>
+        <h3 class="card-title">L1 Rocket</h3>
+        <p class="card-desc">Solo design, build, and launch of a 3" fiberglass H-motor rocket - plus a custom altimeter system and 3D-printed nose cone mount added on top of the base kit to record real flight data.</p>
+        <div class="card-tags"><span class="tag">OnShape</span><span class="tag">OpenRocket</span><span class="tag">Fabrication</span></div>
+      </div>
+      <span class="card-arrow">↗</span>
+    </a>
 
         <a href="projects/f1-rear-wing-cfd.html" class="project-card reveal">
-          <div class="card-img"><img src="images/thumb_f1wing.gif" alt="F1 Active Rear Wing CFD Analysis" loading="lazy" /></div>
-          <div class="card-body">
-            <p class="card-number">01</p>
-            <h3 class="card-title">F1 Active Rear Wing CFD Analysis</h3>
-            <p class="card-desc">Transient sliding-mesh CFD comparing a conventional DRS flap against Ferrari's 230° "Macarena" mechanism — revealing an aerodynamic airbrake spike invisible to steady-state analysis alone.</p>
-            <div class="card-tags"><span class="tag">ANSYS Fluent</span><span class="tag">CFD</span><span class="tag">Transient Analysis</span></div>
-          </div>
-          <span class="card-arrow">↗</span>
-        </a>
+      <div class="card-img"><img src="images/thumb_f1wing.gif" alt="F1 Active Rear Wing Analysis" loading="lazy" /></div>
+      <div class="card-body">
+
+        <h3 class="card-title">F1 Active Rear Wing Analysis</h3>
+        <p class="card-desc">Transient sliding-mesh CFD comparing a conventional DRS flap against Ferrari's 230° "Macarena" mechanism - revealing an aerodynamic airbrake spike during actuation invisible to steady-state analysis alone.</p>
+        <div class="card-tags"><span class="tag">ANSYS Fluent</span><span class="tag">CFD</span><span class="tag">Transient Analysis</span></div>
+      </div>
+      <span class="card-arrow">↗</span>
+    </a>
 
         <a href="projects/mars-rover.html" class="project-card reveal reveal-delay-1">
-          <div class="card-img"><img src="images/thumb_mars.png" alt="Mars Rover EDL Fuel Optimization" loading="lazy" /></div>
-          <div class="card-body">
-            <p class="card-number">02</p>
-            <h3 class="card-title">Mars Rover EDL Fuel Optimization</h3>
-            <p class="card-desc">Constrained nonlinear optimization of entry, descent, and landing fuel consumption across normal and modified atmospheric conditions using COBYLA and SLSQP in Python.</p>
-            <div class="card-tags"><span class="tag">Python</span><span class="tag">SciPy</span><span class="tag">Optimization</span></div>
-          </div>
-          <span class="card-arrow">↗</span>
-        </a>
+      <div class="card-img"><img src="images/thumb_mars.png" alt="Mars Rover EDL Fuel Optimization" loading="lazy" /></div>
+      <div class="card-body">
 
-        <a href="projects/nustars-airframe.html" class="project-card reveal">
-          <div class="card-img"><img src="images/thumb_airframe.png" alt="NUStars Fiberglass Airframe" loading="lazy" /></div>
-          <div class="card-body">
-            <p class="card-number">04 — NUStars · NASA Student Launch</p>
-            <h3 class="card-title">NUStars Fiberglass Composite Airframe</h3>
-            <p class="card-desc">In-house manufactured fiberglass airframe and Von Karman nose cone through six vacuum-bagged layup iterations, validated with ANSYS FEA and CFD.</p>
-            <div class="card-tags"><span class="tag">Composites</span><span class="tag">Vacuum Bagging</span><span class="tag">ANSYS</span></div>
-          </div>
-          <span class="card-arrow">↗</span>
-        </a>
+        <h3 class="card-title">Mars Rover EDL Fuel Optimization</h3>
+        <p class="card-desc">Constrained nonlinear optimization of entry, descent, and landing fuel consumption across normal and modified atmospheric conditions using COBYLA and SLSQP in Python.</p>
+        <div class="card-tags"><span class="tag">Python</span><span class="tag">SciPy</span><span class="tag">Optimization</span></div>
+      </div>
+      <span class="card-arrow">↗</span>
+    </a>
+
+        <a href="projects/nustars-airframe.html" class="project-card reveal reveal-delay-1">
+      <div class="card-img"><img src="images/thumb_airframe.png" alt="NUStars Fiberglass Airframe" loading="lazy" /></div>
+      <div class="card-body">
+        <p class="card-number">NUStars · IREC 2026</p>
+        <h3 class="card-title">NUStars Fiberglass Composite Airframe</h3>
+        <p class="card-desc">In-house manufactured fiberglass airframe and Von Karman nose cone through six vacuum-bagged layup iterations, validated with ANSYS FEA and CFD aerodynamic analysis.</p>
+        <div class="card-tags"><span class="tag">Composites</span><span class="tag">Vacuum Bagging</span><span class="tag">ANSYS</span></div>
+      </div>
+      <span class="card-arrow">↗</span>
+    </a>
 
         <a href="projects/gearbox-design.html" class="project-card reveal reveal-delay-1">
-          <div class="card-img"><img src="images/thumb_gearbox.png" alt="Two-Stage Gearbox Design" loading="lazy" /></div>
-          <div class="card-body">
-            <p class="card-number">08</p>
-            <h3 class="card-title">Two-Stage Gearbox Design</h3>
-            <p class="card-desc">Full AGMA-based design of a 70 kW two-stage spur gearbox — three shafts, four gears, six bearings — each sized with a calculated, traceable margin against failure.</p>
-            <div class="card-tags"><span class="tag">AGMA</span><span class="tag">Shaft Design</span><span class="tag">Bearing Selection</span></div>
-          </div>
-          <span class="card-arrow">↗</span>
-        </a>
+      <div class="card-img"><img src="images/thumb_gearbox.png" alt="Two-Stage Gearbox Design" loading="lazy" /></div>
+      <div class="card-body">
 
+        <h3 class="card-title">Two-Stage Gearbox Design</h3>
+        <p class="card-desc">Full AGMA-based design of a 70 kW two-stage spur gearbox - three shafts, four gears, six bearings - each sized with a calculated, traceable margin against fatigue and static failure.</p>
+        <div class="card-tags"><span class="tag">AGMA</span><span class="tag">Shaft Design</span><span class="tag">Bearing Selection</span></div>
+      </div>
+      <span class="card-arrow">↗</span>
+    </a>
       </div>
       <div style="text-align: center; margin-top: 3rem;">
-        <a href="projects.html" class="btn-secondary">View All 13 Projects ↗</a>
+        <a href="projects.html" class="btn-secondary">View All 14 Projects ↗</a>
       </div>
     </div>
   </section>
+
+
 
   <!-- EXPERIENCE -->
   <section style="background: var(--cream); border-top: 1px solid var(--border); padding: 6rem 2.5rem;" id="experience">
     <div style="max-width: var(--max-w); margin: 0 auto;">
       <p class="label reveal">Professional Experience</p>
       <h2 class="reveal reveal-delay-1" style="margin-top: 0.5rem; margin-bottom: 3rem;">Work &amp; Research</h2>
-      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 2px; background: var(--border);">
+      <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 2px; background: transparent;">
+
+
 
         <div class="reveal" style="background: var(--warm-white); padding: 2rem;">
-          <p class="label" style="color: var(--terracotta); margin-bottom: 0.5rem;">Mar 2026 — Present</p>
+          <p class="label" style="color: var(--terracotta); margin-bottom: 0.5rem;">Mar 2026 - Present</p>
           <h3 style="font-family: var(--font-display); font-size: 1.05rem; margin-bottom: 0.3rem;">Undergraduate Researcher</h3>
           <p style="font-size: 0.875rem; color: var(--stone); font-family: var(--font-mono); margin-bottom: 0.7rem;">FAST-AM Lab · Northwestern University</p>
-          <p style="font-size: 0.875rem; color: var(--charcoal-mid);">Investigating vibration-assisted wire-laser directed energy deposition of Inconel 718 — fixture design, ANSYS Fluent multiphysics modeling, and high-speed imaging analysis, supported by a $4,500 McCormick research award.</p>
+          <p style="font-size: 0.875rem; color: var(--charcoal-mid);">Rodrigo characterized vibration-assisted wire-laser DED using high-speed imaging and EBSD, validated a flexure-guided fixture in ANSYS Mechanical, and developed a transient Fluent model.</p>
+        </div>
+
+        <div class="reveal" style="background: var(--warm-white); padding: 2rem;">
+          <p class="label" style="color: var(--terracotta); margin-bottom: 0.5rem;">Aug 2026 - Present</p>
+          <h3 style="font-family: var(--font-display); font-size: 1.05rem; margin-bottom: 0.3rem;"><a href="experience.html#lspace">Lead Systems Engineer</a></h3>
+          <p style="font-size: 0.875rem; color: var(--stone); font-family: var(--font-mono); margin-bottom: 0.7rem;">NASA L’SPACE Mission Concept Academy</p>
+          <p style="font-size: 0.875rem; color: var(--charcoal-mid);">Rodrigo led multidisciplinary integration for a robotic lunar south-pole mission concept, connecting subsystem interfaces and science payload requirements through trade studies and risk assessment.</p>
+        </div>
+
+        <div class="reveal" style="background: var(--warm-white); padding: 2rem;">
+          <p class="label" style="color: var(--terracotta); margin-bottom: 0.5rem;">Aug 2024 - Present</p>
+          <h3 style="font-family: var(--font-display); font-size: 1.05rem; margin-bottom: 0.3rem;"><a href="experience.html#nustars">Launch Vehicle Engineer</a></h3>
+          <p style="font-size: 0.875rem; color: var(--stone); font-family: var(--font-mono); margin-bottom: 0.7rem;">NUStars · Northwestern University</p>
+          <p style="font-size: 0.875rem; color: var(--charcoal-mid);">Rodrigo manufactured a composite airframe flown at IREC 2026 and integrated an onboard camera system that recorded test and competition flights for NASA Student Launch 2025.</p>
         </div>
 
         <div class="reveal reveal-delay-1" style="background: var(--warm-white); padding: 2rem;">
-          <p class="label" style="color: var(--terracotta); margin-bottom: 0.5rem;">Jan 2026 — May 2026</p>
+          <p class="label" style="color: var(--terracotta); margin-bottom: 0.5rem;">Jan 2026 - Mar 2026</p>
           <h3 style="font-family: var(--font-display); font-size: 1.05rem; margin-bottom: 0.3rem;">Engineering Design Intern</h3>
           <p style="font-size: 0.875rem; color: var(--stone); font-family: var(--font-mono); margin-bottom: 0.7rem;">Tackform</p>
-          <p style="font-size: 0.875rem; color: var(--charcoal-mid);">Designed and revised vehicle-mounted mechanical hardware in SolidWorks — around 15 manufacturable components, applying DFMA for third-party production.</p>
+          <p style="font-size: 0.875rem; color: var(--charcoal-mid);">Rodrigo created 10+ vehicle-mounted components in SolidWorks, developing parametric designs around automotive vibration, fastener load paths, and manufacturing requirements.</p>
         </div>
 
         <div class="reveal" style="background: var(--warm-white); padding: 2rem;">
-          <p class="label" style="color: var(--terracotta); margin-bottom: 0.5rem;">Jun 2025 — Aug 2025</p>
+          <p class="label" style="color: var(--terracotta); margin-bottom: 0.5rem;">Jun 2025 - Aug 2025</p>
           <h3 style="font-family: var(--font-display); font-size: 1.05rem; margin-bottom: 0.3rem;">Process Engineering Intern</h3>
           <p style="font-size: 0.875rem; color: var(--stone); font-family: var(--font-mono); margin-bottom: 0.7rem;">CertainTeed, Saint-Gobain</p>
-          <p style="font-size: 0.875rem; color: var(--charcoal-mid);">Redesigned date-coder placement across four bagger lines on an automated fiberglass insulation line, cutting downtime ~5% and recovering ~$2,000/day in output.</p>
+          <p style="font-size: 0.875rem; color: var(--charcoal-mid);">Rodrigo redesigned date-coder placement across four bagger lines, reducing downtime by approximately 5% and recovering about $2,000 per day in production output.</p>
         </div>
 
         <div class="reveal reveal-delay-1" style="background: var(--warm-white); padding: 2rem;">
-          <p class="label" style="color: var(--terracotta); margin-bottom: 0.5rem;">Jun 2024 — Aug 2024</p>
-          <h3 style="font-family: var(--font-display); font-size: 1.05rem; margin-bottom: 0.3rem;">Digital Transformation Summer Analyst</h3>
+          <p class="label" style="color: var(--terracotta); margin-bottom: 0.5rem;">Jun 2024 - Aug 2024</p>
+          <h3 style="font-family: var(--font-display); font-size: 1.05rem; margin-bottom: 0.3rem;">Data Analysis Intern</h3>
           <p style="font-size: 0.875rem; color: var(--stone); font-family: var(--font-mono); margin-bottom: 0.7rem;">City National Bank of Florida</p>
-          <p style="font-size: 0.875rem; color: var(--charcoal-mid);">Used SQL, Excel, and Qlik to build workforce/cost models and validate hundreds of client records supporting forecasting and business intelligence reporting.</p>
+          <p style="font-size: 0.875rem; color: var(--charcoal-mid);">Rodrigo analyzed hundreds of records with SQL, Excel, and Qlik to produce forecasting and cost models for a $16B bank.</p>
         </div>
 
         <div class="reveal" style="background: var(--warm-white); padding: 2rem;">
-          <p class="label" style="color: var(--terracotta); margin-bottom: 0.5rem;">Jun 2023 — Aug 2023</p>
+          <p class="label" style="color: var(--terracotta); margin-bottom: 0.5rem;">Jun 2023 - Aug 2023</p>
           <h3 style="font-family: var(--font-display); font-size: 1.05rem; margin-bottom: 0.3rem;">Financial Planning and Analysis Intern</h3>
           <p style="font-size: 0.875rem; color: var(--stone); font-family: var(--font-mono); margin-bottom: 0.7rem;">City National Bank of Florida</p>
-          <p style="font-size: 0.875rem; color: var(--charcoal-mid);">Diagnosed branch performance gaps and built structured turnaround plans across operating cost, revenue, and productivity metrics.</p>
+          <p style="font-size: 0.875rem; color: var(--charcoal-mid);">Rodrigo evaluated branch performance and developed turnaround plans addressing operating costs, revenue, productivity, and efficiency.</p>
         </div>
 
       </div>
@@ -173,26 +221,13 @@
     </div>
   </section>
 
-  <!-- ABOUT -->
-  <section class="about-section" id="about">
-    <div class="about-inner">
-      <div>
-        <p class="about-label">About</p>
-        <h2 class="about-title reveal">Engineering from first principles to physical artifact.</h2>
-      </div>
-      <div class="about-content reveal reveal-delay-1">
-        <p>
-          I'm pursuing a combined BS/MS in Mechanical Engineering at Northwestern University 
-          with an Aerospace Concentration. My work spans the full engineering arc — from 
-          constrained optimization and CFD to composite layup in a lab, from FEA validation 
-          in ANSYS to physical testing under realistic loading conditions.
-        </p>
-        <p>
-          I conduct undergraduate research in Professor Tao Sun's FAST-AM Lab, investigating 
-          vibration-assisted wire-laser directed energy deposition of Inconel 718. Outside of 
-          research, I build and fly high-power rockets with NUStars and serve as Academic 
-          Affairs Coordinator for Delta Tau Delta.
-        </p>
+
+
+  <!-- TECHNICAL SKILLS -->
+  <section class="home-skills" id="skills" aria-labelledby="skills-title">
+    <div class="home-skills-inner">
+      <p class="about-label reveal">Technical Toolkit</p>
+      <h2 class="about-title reveal" id="skills-title">Engineering Skills</h2>
         <div class="skills-grid reveal reveal-delay-2">
           <div class="skill-group">
             <p class="skill-group-title">CAD &amp; Simulation</p>
@@ -214,12 +249,7 @@
           </div>
           <div class="skill-group">
             <p class="skill-group-title">Manufacturing</p>
-            <ul class="skill-list">
-              <li>Composite Layup &amp; Vacuum Bagging</li>
-              <li>Binder Jet Printing · 316L Steel</li>
-              <li>FDM — Nylon 12, ABS, PLA</li>
-              <li>Wire-Laser DED · Inconel 718</li>
-            </ul>
+            <ul class="skill-list"><li>Composite Layup &amp; Vacuum Bagging</li><li>3D Printing</li><li>Wire-Laser DED</li><li>Binder Jetting</li><li>Bridgeport Mill</li><li>Waterjet</li><li>Laser Cutting</li></ul>
           </div>
           <div class="skill-group">
             <p class="skill-group-title">Analysis Methods</p>
@@ -231,10 +261,7 @@
             </ul>
           </div>
         </div>
-        <div style="margin-top: 2.5rem;">
-          <a href="about.html" class="btn-secondary">Read More About Me ↗</a>
-        </div>
-      </div>
+
     </div>
   </section>
 
